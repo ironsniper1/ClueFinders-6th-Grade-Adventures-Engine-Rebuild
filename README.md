@@ -83,7 +83,7 @@ Helpful things to include:
 2. **What you did** just before it, step by step.
 3. **What happened**, and **what you expected** or what the original game does there.
 4. **How often:** every time, or only sometimes.
-5. **Your Windows version**, and the date you downloaded or built the source.
+5. **Your Windows version**, and the release you use (for example 1.0.0), or the date you built the source.
 6. **A screenshot**, if it is something you can see.
 7. **`CF6.log`**, copied before you start the game again, because each start replaces it. If you can repeat the problem, run it once with more detail:
 
@@ -97,7 +97,7 @@ Helpful things to include:
 
 ## Getting the game running
 
-1. [Build `CF6.exe`](#building).
+1. Download the zip from the [latest release](https://github.com/ironsniper1/ClueFinders-6th-Grade-Adventures-Engine-Rebuild/releases/latest) and unzip it, or [build `CF6.exe`](#building) yourself.
 2. Give it the game's files, in one of these ways:
    - **A copy of the CD (recommended):** copy the CD's `Data` folder to a folder on your PC and put `CF6.exe` beside it.
    - **The CD or a mounted image:** put it in the drive and run `CF6.exe` from anywhere.
@@ -400,7 +400,7 @@ These are the working tools, kept for reference rather than as a finished pipeli
 |---|---|
 | "The game's files weren't found" | Check that `Data` holds `Movies`, `RSC` and `Scripts`, then put `CF6.exe` beside `Data` or use `--data`. |
 | "That folder doesn't hold the game" | Pick the folder that contains `Data`, or `Data` itself. |
-| Windows warns about an unknown program | New, unsigned programs often set this off. Build it from this source yourself, so you know what is in it. |
+| Windows warns about an unknown program | New, unsigned programs often set this off. Check the zip's SHA-256 against the one on the release page, or build it from this source yourself, so you know what is in it. |
 | No sound | Check that Windows has a working output device, then restart the game. Without one the game runs silently. |
 | Your players are missing | Look for `CF6.dat` both beside `CF6.exe` and in `%LOCALAPPDATA%\ClueFinders6`. The first lines of `CF6.log` say which folder is used. |
 | Nothing happens when it is started a second time | Only one copy runs at a time; the running one comes to the front. |
