@@ -1,0 +1,120 @@
+F	0048bd22	__cdecl		double	double|x|4;double|y|c
+F	0048bd19	__cdecl		double	
+F	00469dd5	__cdecl		void	CacheJob *|job|4
+F	0046a1be	__cdecl		void	CacheJob *|job|4
+F	0040f797	__cdecl		void	PartEntry *|part|4
+F	0040f822	__cdecl		void	PartEntry *|part|4
+F	0040f84e	__cdecl		bool	PartEntry *|part|4;int|id|8
+F	0040f861	__cdecl		void	PartEntry *|part|4;OMRect *|offset|8
+F	0040fb1f	__cdecl		void	PartEntry *|part|4;OMCursor *|cursor|8
+F	0040fb33	__cdecl		void	PartEntry *|part|4;OMCursor *|cursor|8
+F	0040fb47	__cdecl		void	PartEntry *|part|4
+F	0041001c	__cdecl		void	PartEntry *|part|4
+F	00410035	__cdecl		void	PartEntry *|part|4
+F	0041004e	__cdecl		void	PartEntry *|part|4;int *|attribute|8
+F	004104c9	__cdecl		void	PartEntry *|part|4
+F	0042db90	this	PuzzleData	PuzzleAnswer *	int|index|4
+F	0042dbd0	this	PuzzleData	PuzzleContainer *	int|index|4
+F	0042dc10	this	PuzzleData	PuzzleText *	int|index|4
+F	0042dc70	this	PuzzleData	PuzzleGraphic *	int|index|4
+F	0042dc50	this	PuzzleData	int	
+F	0042dcb0	this	PuzzleData	int	
+F	0042dcd0	this	PuzzleSet	int	
+F	0042bb2d	this	PuzzleSet	PuzzleData *	
+F	0040f9a7	this	OMMultiTrinket	OMAnimation *	int|partId|4
+F	0045f409	this	OMMemCanvas	int	byte **|pixels|4;uint *|pitch|8
+F	00440020	this	ListIterator	void *	
+F	0041dbb7	__cdecl		void	FidgetEntry *|fidget|4;RCharacter *|character|8
+F	00418340	this	List	void	void *|item|4
+F	0041f540	this	List	void	void *|item|4
+F	0043fac0	this	List	void	void *|item|4
+F	00446e70	this	List	void	void *|item|4
+F	0044add0	this	List	void	void *|item|4
+F	0044e6f0	this	List	void	void *|item|4
+F	004554c0	this	List	void	void *|item|4
+F	004554e0	this	List	void	void *|item|4
+F	0045c8a0	this	List	void	void *|item|4
+F	0045c8c0	this	List	void	void *|item|4
+F	004618a0	this	List	void	void *|item|4
+F	00462bb0	this	List	void	void *|item|4
+F	00462bf0	this	List	void	void *|item|4
+F	00462c10	this	List	void	void *|item|4
+F	00462c50	this	List	void	void *|item|4
+F	00465dd0	this	List	void	void *|item|4
+F	00465df0	this	List	void	void *|item|4
+F	00467960	this	List	void	void *|item|4
+F	00468a20	this	List	void	void *|item|4
+F	0046be30	this	List	void	void *|item|4
+F	00478de0	this	List	void	void *|item|4
+F	00478e20	this	List	void	void *|item|4
+F	00478eb0	this	List	void	void *|item|4
+F	00478f40	this	List	void	void *|item|4
+F	00478fd0	this	List	void	void *|item|4
+F	00408f47	__cdecl		OMFont *	FontSubstitution *|substitution|4
+F	00408d27	__cdecl		OMFont *	char *|name|4;int|style|8;int|size|c
+F	004089b3	__cdecl		int	FontSubstitution *|entry|4;short|id|8
+F	004089e5	__cdecl		int	FontSubstitution *|entry|4;FontKey *|key|8
+F	00402f90	this	RDatFile	void	void *|argument|4
+F	00402fa0	this	RDatFile	void	void *|argument|4
+F	00425dc0	this	RDatFile	void	void *|argument|4
+F	00425dd0	this	RDatFile	void	void *|argument|4
+F	00425de0	this	RDatFile	void	void *|argument|4
+F	00425e10	this	RDatFile	void	void *|argument|4
+F	00425e20	this	RDatFile	void	void *|argument|4
+F	00473090	this	RDatFile	void	void *|argument|4;void *|argument2|8;void *|argument3|c
+F	0042bb57	this	PuzzleSet	PuzzleData *	int|puzzleId|4
+F	0040cf70	this	OMPoint	int	
+F	00458b90	this	OMPoint	int	
+F	00458d8f	this	OMPoint	int	
+F	0040bf14	__cdecl		int	OMColor|color|4
+F	0040cfe0	this	OMCanvas	void	OMCanvas *|source|4;OMRect|sourceRect|8;int|destX|18;int|destY|1c;uint|mode|20;OMRegion *|clipRegion|24
+F	004136d8	this	RAttributeContainer	RAttributeContainer *	OMRect|area|4;int|z|14;char *|name|18
+F	0041401d	this	RAttributeContainer	void	OMPoint|newPoint|4
+F	00414b70	this	OMRect	OMPoint *	OMPoint *|result|4
+F	00414c40	this	OMRect	OMRect *	OMRect *|result|4;OMRect *|other|8
+F	00417321	this	RAnswer	RAnswer *	OMPoint|position|4;int|z|c
+F	00417c06	this	RAnswer	void	OMRect|area|4
+F	00427ca9	this	RGraphicAnswer	RGraphicAnswer *	OMPoint|position|4;int|z|c;short|animationId|10;char *|name|14;int|answerValue|18
+F	0042806d	this	RGraphicAnswer	void	OMPoint|newHotPoint|4
+F	00428849	this	RGraphicTextAnswer	RGraphicTextAnswer *	OMPoint|position|4;int|z|c;short|animationId|10;char *|name|14;char *|label|18;int|answerValue|1c
+F	00428f3f	this	RGraphicTextAnswer	void	OMPoint|newOffset|4
+F	00429df9	this	RText	RText *	char *|text|4;OMFont *|font|8;short|color|c;OMRect|area|10;int|style|20;OMTrinketWorld *|world|24
+F	00429f58	this	RText	RText *	char *|text|4;OMFont *|font|8;short|color|c;OMPoint|position|10;int|style|18;OMTrinketWorld *|world|1c
+F	00439b30	this	RoadTextBox	RoadTextBox *	OMRect|area|4;Callback *|callback|14
+F	0043a149	this	RStackingContainer	RStackingContainer *	OMRect|area|4;int|z|14;int|containerValue|18;int|answerCount|1c
+F	0044acf0	this	OMMainWindow	void	OMRect|newRect|4
+F	00458368	__cdecl		uint	OMCanvas *|canvas|4;OMColor|color|8
+F	00489e09	__cdecl		int	char *|result|4;char *|format|8;...|x|c
+F	0048a9c1	__cdecl		int	void *|file|4;char *|format|8;...|x|c
+F	0048bcc3	__cdecl		int	char *|text|4;char *|format|8;...|x|c
+F	00489eef	__cdecl		int	char *|text|4
+F	0047f57c	__cdecl		void	byte *|destination|4;byte|colorIndex|8;int|count|c
+F	00424964	this	DatVariable	void	double|value|4
+F	0045419d	__cdecl		Dll16Module *	char *|fileName|4
+F	00453dd3	__cdecl		bool	char *|fileName|4
+F	00489c90	__cdecl		char *	char *|destination|4;char *|source|8
+F	00489ca0	__cdecl		char *	char *|destination|4;char *|source|8
+F	004954f0	__cdecl		int	char *|first|4;char *|second|8
+F	0048b200	__cdecl		void *	void *|destination|4;void *|source|8;uint|count|c
+F	00492200	__cdecl		void *	void *|destination|4;void *|source|8;uint|count|c
+F	00492ca3	__cdecl		int	char *|fileName|4;int|openFlags|8;...|x|c
+F	0048bc6c	__cdecl		double	char *|text|4
+F	0048a5aa	__cdecl		int	int|character|4
+F	0048ab7c	__cdecl		int	int|character|4
+F	0041c526	this	RAssess	RAssess *	int|argument|4
+F	0041fd00	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	0042ec20	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	004525e0	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	0042294c	this	RContainer	void	void *|answer|4
+F	00422967	this	RContainer	void	void *|answer|4
+F	00423635	this	RDatFile	RDatFile *	int|argument1|4;int|argument2|8
+F	00424780	this	DatVariable	DatVariable *	char *|name|4;double|value|8
+F	00425aef	this	RDatFile	void	int|unused|4
+F	00447480	this	OMMainWindow	OMMainWindow *	int|displayMode|4;OMRect *|area|8;OMColor *|background|c;int|style|10;int|lastArgument|14
+F	00452c26	this	OMRect	void	int|deltaX|4;int|deltaY|8
+F	0045f8a6	this	OMMemCanvas	bool	void *|region|4;int|unused|8
+F	00475736	this	ScriptEngine	bool	int *|position|4;int|argumentCount|8
+F	0047b86c	this	RKbdInp	void	void *|unused|4
+F	0046add9	__cdecl		ScriptObject *	char *|className|4;char *|firstArgument|8;...|x|c
+F	0046b29b	__cdecl		int	ScriptObject *|target|4;char *|verbName|8;char *|firstArgument|c;...|x|10
+F	0046e3a9	this	OMTrinket	int	OMPoint *|point|4

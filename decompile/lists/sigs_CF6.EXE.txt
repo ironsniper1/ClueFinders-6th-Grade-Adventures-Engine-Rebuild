@@ -1,0 +1,125 @@
+F	0047e262	__cdecl		double	double|x|4;double|y|c
+F	0041bed3	__cdecl		void	MapLink *|link|4
+F	0041bf30	__cdecl		void	MapState *|mapState|4
+F	0041bfa5	__cdecl		void	MapState *|mapState|4
+F	0041c12e	__cdecl		void	MapState *|mapState|4;TokenGroup *|tokenGroup|8
+F	0041bfe9	__cdecl		void	MapState *|mapState|4;TokenGroup *|tokenGroup|8
+F	0041c544	__cdecl		void	ActivityInfo *|activity|4;int|isPractice|8
+F	0041c4f4	__cdecl		void	ActivityInfo *|activity|4
+F	0041f376	__cdecl		void	TokenGroup *|tokenGroup|4
+F	00420a40	__cdecl		bool	ActivityInfo *|activity|4;int|id|8
+F	00420a80	__cdecl		bool	MapState *|mapState|4;int|id|8
+F	00420b00	__cdecl		bool	TokenGroup *|tokenGroup|4;int|type|8
+F	00420a60	__cdecl		bool	ActivityMovie *|movie|4;int|id|8
+F	00420aa0	__cdecl		bool	MapLink *|link|4;int|direction|8
+F	00420ac0	__cdecl		bool	MapLink *|link|4;int|stateId|8
+F	00420ae0	__cdecl		bool	MapLink *|link|4;int|stateId|8
+F	0041bc2c	__cdecl		void	MapState *|mapState|4
+F	0041f359	__cdecl		void	TokenGroup *|tokenGroup|4
+F	0045cbf0	__cdecl		void	CacheJob *|job|4
+F	0045ce70	__cdecl		void	CacheJob *|job|4
+F	00411c90	__cdecl		bool	FidgetGroup *|group|4;int|id|8
+F	00411d23	__cdecl		void	FidgetGroup *|group|4
+F	00411cbf	__cdecl		void	CharacterSpeech *|speech|4
+F	004121f5	__cdecl		void	FidgetEntry *|fidget|4;RCharacter *|character|8
+F	004125e2	__cdecl		void	FidgetEntry *|fidget|4;RCharacter *|character|8
+F	004126ca	__cdecl		void	FidgetEntry *|fidget|4;RCharacter *|character|8
+F	00412719	__cdecl		void	FidgetEntry *|fidget|4;RCharacter *|character|8
+F	00412768	__cdecl		void	FidgetEntry *|fidget|4
+F	00423491	__cdecl		void	TrinketEntry *|entry|4
+F	00423ddd	__cdecl		void	TrinketEntry *|entry|4;int|tag|8
+F	00489020	this	OMIStreamMem	void	
+F	00412a97	this	RCharacter	void	FidgetGroup *|group|4
+F	00427640	this	ListIterator	void *	
+F	00455d70	this	ListIterator	void *	
+F	00455e10	this	ListIterator	void	void *|item|4
+F	0044fc90	this	OMMemCanvas	int	byte **|pixels|4;uint *|pitch|8
+F	00404217	__cdecl		OMFont *	FontSubstitution *|substitution|4
+F	00403ff7	__cdecl		OMFont *	char *|name|4;int|style|8;int|size|c
+F	00403c83	__cdecl		int	FontSubstitution *|entry|4;short|id|8
+F	00403cb5	__cdecl		int	FontSubstitution *|entry|4;FontKey *|key|8
+F	004676e0	__cdecl		void	List *|collisions|4;OMTrinket *|trinket|8
+F	00427e20	this	RDatFile	void	void *|argument|4
+F	00427e30	this	RDatFile	void	void *|argument|4
+F	004318c0	this	RDatFile	void	void *|argument|4
+F	004318d0	this	RDatFile	void	void *|argument|4
+F	004318e0	this	RDatFile	void	void *|argument|4
+F	004318f0	this	RDatFile	void	void *|argument|4
+F	00431900	this	RDatFile	void	void *|argument|4
+F	00431910	this	RDatFile	void	void *|argument|4
+F	00431930	this	RDatFile	void	void *|argument|4
+F	0040d510	this	OMTrinket	OMRect *	
+F	0044aef0	this	OMCanvas	int *	OMColor *|color|4
+F	00470bc0	this	RSmackerMovie	void	OMColor *|palette|4
+F	0047b430	this	OMButton	void	
+F	0047b450	this	OMButton	int	
+F	0047b8f0	this	OMButton	void	
+F	0047b7a0	this	RTStaticText	void	
+F	004784c0	this	MethodCallback	void	
+F	00475580	this	MethodCallback	void	int|argument|4
+F	00402c50	this	OMPoint	int	
+F	0043b180	this	OMPoint	int	
+F	00401fb2	this	GameWorld	void	int|direction|4;OMPoint|speed|8;int|steps|10;Callback *|callback|14
+F	0040a7de	__cdecl		void	OMColor|color|4;float *|hue|10;float *|saturation|14;float *|value|18
+F	0040b373	__cdecl		int	OMPoint|a|4;OMPoint|b|c
+F	0041aff9	this	RHotSpot	RHotSpot *	OMPoint|topLeft|4;OMPoint|bottomRight|c;int|z|14;OMTrinketWorld *|world|18
+F	0041b0c1	this	RHotSpot	RHotSpot *	OMRect|area|4;int|z|14;OMTrinketWorld *|world|18
+F	0043b2e0	this	ParagraphBlock	void	OMPoint|newOrigin|4
+F	0043b660	this	Locket	Locket *	short|textResource|4;OMRect|area|8;short|upButtonResource|18;short|downButtonResource|1c;int|font|20;int|withImages|24
+F	00444de9	this	EPAMatch	EPAMatch *	OMRect|left|4;OMRect|right|14;int|count|24;short|font|28;int|color|2c
+F	0044ba40	__cdecl		uint	OMCanvas *|canvas|4;OMColor|color|8
+F	0044f710	this	OMMainWindow	void	OMRect|newRect|4
+F	00402e40	this	OMCanvas	void	OMCanvas *|source|4;OMRect|sourceRect|8;int|destX|18;int|destY|1c;uint|mode|20;OMRegion *|clipRegion|24
+F	00446bd0	this	OMRect	OMPoint *	OMPoint *|result|4
+F	0045a3f0	this	OMWndCanvas	bool	OMMemCanvas *|backBuffer|4
+F	0045a670	this	OMWndCanvas	void	OMMemCanvas *|backBuffer|4
+F	00477e70	this	RText	void	char *|result|4
+F	004532b0	this	OMWaveSound	int	int|playAsync|4
+F	0047be9d	__cdecl		int	void *|file|4;char *|format|8;...|x|c
+F	0047cb90	__cdecl		int	char *|result|4;char *|format|8;...|x|c
+F	0047cec4	__cdecl		int	char *|text|4;char *|format|8;...|x|c
+F	0047bfa8	__cdecl		int	char *|text|4
+F	00455fc0	__cdecl		void *	short|id|4;char *|typeName|8;int|sourceIndex|c
+F	0046a6d0	__cdecl		AttachedWave *	short|soundId|4;OMAnimation *|animation|8
+F	0046c0d0	__cdecl		void	byte *|destination|4;byte|colorIndex|8;int|count|c
+F	0040b8b8	__cdecl		void	DeletionListener *|entry|4;RAnimation *|deleted|8
+F	004118d4	__cdecl		void	DeletionListener *|entry|4;RCharacter *|deleted|8
+F	00422d5a	__cdecl		void	DeletionListener *|entry|4;RMultiTrinket *|deleted|8
+F	004073f0	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	00420980	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	00436b90	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	0043a8d0	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	00446fa0	this	ListIterator	ListIterator *	ListIterator *|result|4;int|unused|8
+F	00423650	this	RMultiTrinket	void	void *|unused|4
+F	0042fd0b	this	DatVariable	DatVariable *	char *|name|4;double|value|8
+F	0042ff4b	this	DatVariable	void	double|value|4
+F	0044d040	this	OMMainWindow	OMMainWindow *	int|displayMode|4;OMRect *|area|8;OMColor *|background|c;int|style|10;int|lastArgument|14
+F	0044ffc0	this	OMMemCanvas	uint	void *|region|4;int|unused|8
+F	004516b0	__cdecl		StreamLocation *	StreamLocation *|result|4;char *|fileName|8
+F	00458eb0	__cdecl		StreamLocation *	StreamLocation *|result|4;ushort|id|8;char *|typeName|c;char *|fileName|10
+F	00458f80	__cdecl		bool	char *|fileName|4
+F	00459120	__cdecl		Dll16Module *	char *|fileName|4
+F	0045fc50	this	ScriptEngine	uint	int *|position|4;int|argumentCount|8
+F	0046f9e0	__cdecl		void	OMColor *|result|4;float|hue|8;float|saturation|c;float|value|10
+F	00475cd0	this	RVText	void	OMRect *|area|4;int|textInfo|8;OMFont *|font|c;short|color|10
+F	00476450	this	DragCursorTrinketBase	void	void *|argument|4
+F	00455f80	__cdecl		void	char *|fileName|4
+F	0047c640	__cdecl		char *	char *|destination|4;char *|source|8
+F	0047c650	__cdecl		char *	char *|destination|4;char *|source|8
+F	0047cde0	__cdecl		char *	char *|text|4;int|character|8
+F	0047cb10	__cdecl		char *	char *|text|4;char *|pattern|8
+F	004883b0	__cdecl		int	char *|first|4;char *|second|8
+F	00482930	__cdecl		void *	void *|destination|4;void *|source|8;uint|count|c
+F	00486480	__cdecl		void *	void *|destination|4;void *|source|8;uint|count|c
+F	00485f95	__cdecl		int	char *|fileName|4;int|openFlags|8;...|x|c
+F	0047e1e6	__cdecl		double	char *|text|4
+F	0047d3ab	__cdecl		int	int|character|4
+F	0047d788	__cdecl		int	int|character|4
+F	00455fa0	__cdecl		void	char *|fileName|4
+F	00456050	__cdecl		void	char *|fileName|4;int|deactivate|8
+F	00456090	__cdecl		void	char *|fileName|4;int|activate|8
+F	00456220	__cdecl		OMResourceSource *	char *|fileName|4
+F	004570a0	__cdecl		CacheJob *	char *|name|4
+F	00462f90	__cdecl		ScriptObject *	char *|className|4;char *|firstArgument|8;...|x|c
+F	004632b0	__cdecl		int	ScriptObject *|target|4;char *|verbName|8;char *|firstArgument|c;...|x|10
+F	00406b24	__cdecl		void	

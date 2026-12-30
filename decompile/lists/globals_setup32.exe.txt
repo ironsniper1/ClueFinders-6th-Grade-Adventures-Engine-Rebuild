@@ -1,0 +1,54 @@
+42d484 loadPagesText:char[4]; 42e248 docManagerCreateFlag ?; 42f304 hotSpotFieldCursor:char *; 42f308 hotSpotFieldBuffer:char[1023]; 42f707 hotSpotFieldBufferEnd:char; 42f708 printWasAborted; 42f70c printAbortWindow:void *
+42f710 pageStepFieldCursor:char *; 42f714 pageStepFieldBuffer:char[1023]; 42fb13 pageStepFieldBufferEnd:char; 42fb18 setupApp
+42fbe8 isWindowsNT; 42fbec setupLogText1:char *; 42fbf0 setupAppText:char *; 42fbf4 setupLogText2:char *; 42fbf8 setupLogText3:char *; 42fbfc setupLogText4:char *; 42fc00 isWindows31; 42fc04 isWindows95 ?; 42fc14 isInSettingChange
+431540 pfnGetSystemMetrics:void *; 431544 pfnMonitorFromWindow:void *; 431548 pfnMonitorFromRect:void *; 43154c pfnMonitorFromPoint:void *; 431550 pfnGetMonitorInfo:void *; 431554 pfnEnumDisplayMonitors:void *; 431558 multiMonitorIsInitialized
+4318e4 pendingDocManager:void *; 4318e8 staticDocManager:void *; 43192c dlgCreateWindow ?; 431930 scrollBarWidth; 431934 scrollBarHeight; 431980 dotBitmap:void *; 431984 msgFilterHelpCode; 43198c isWin4; 431998 scrollMetricsAreSet; 43199c isDbcs ?
+42de74 afxEmptyString:char *
+
+0042d000 __xc_a
+0042d07c __xc_z
+0042d080 __xi_a
+0042d094 __xi_z
+0042d098 __xp_a
+0042d0a0 __xp_z
+0042d0a4 __xt_a
+0042d0ac __xt_z
+0042e354 __NLG_Destination_address
+0042e35c __NLG_Destination_framePointer
+0042e6e0 _lockHeap
+0042e700 _lockExit
+0042e710 _lockMultibyte
+0042e720 _lockThreadData
+00431be0 gmtCache_yearMonth
+00431be4 gmtCache_weekdayDay
+00431be8 gmtCache_hourMinute
+00431bec gmtCache_secondMs
+00431c2c _osver
+00431c30 _winver
+00431c34 _winmajor
+00431c38 _winminor
+00431e74 timeZone_StandardDate_wYear:short
+00431e76 timeZone_StandardDate_wMonth:short
+00431e78 timeZone_StandardDate_wDayOfWeek:short
+00431e7a timeZone_StandardDate_wDay:short
+00431e7c timeZone_StandardDate_wHour:short
+00431e7e timeZone_StandardDate_wMinute:short
+00431e80 timeZone_StandardDate_wSecond:short
+00431e82 timeZone_StandardDate_wMilliseconds:short
+00431ec8 timeZone_DaylightDate_wYear:short
+00431eca timeZone_DaylightDate_wMonth:short
+00431ecc timeZone_DaylightDate_wDayOfWeek:short
+00431ece timeZone_DaylightDate_wDay:short
+00431ed0 timeZone_DaylightDate_wHour:short
+00431ed2 timeZone_DaylightDate_wMinute:short
+00431ed4 timeZone_DaylightDate_wSecond:short
+00431ed6 timeZone_DaylightDate_wMilliseconds:short
+00431f48 pfnMessageBoxA:void *
+00431f4c pfnGetActiveWindow:void *
+00431f50 pfnGetLastActivePopup:void *
+00431f54 ctrlc_action:void *
+00431f58 ctrlbreak_action:void *
+00431f5c abort_action:void *
+00431f60 term_action:void *
+42ef3c _tzname; 42ef40 _tznameDaylight; 42ef48 dstStart_year; 42ef4c dstStart_yearDay; 42ef50 dstStart_ms; 42ef58 dstEnd_year; 42ef5c dstEnd_yearDay; 42ef60 dstEnd_ms; 433110 __mbulinfo:short[6]; 42e350 __NLG_Destination
+42fc18 _afxMsgCache; 4319d0 _afxLockInit; 431a30 _afxResourceLock; 431a18 _afxLockInitLock; 425664 dotBitmapBits

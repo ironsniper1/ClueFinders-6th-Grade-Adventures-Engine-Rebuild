@@ -1,0 +1,4 @@
+416f47 CDialog::SetOccDialogInfo
+4181ce CWnd::GetSuperWndProcAddr
+41bd5a CWinThread::ExitInstance
+41fa7d CFrameWnd::GetActiveView

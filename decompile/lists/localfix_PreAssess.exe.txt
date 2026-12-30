@@ -1,0 +1,597 @@
+00456f79	puVar2	PaletteTable *
+0042b95f	puVar1	PuzzleText *
+0042ba08	puVar1	PuzzleText *
+0042b909	puVar1	PuzzleGraphic *
+0041d80d	local_20	SpeechAnim *
+0041d80d	local_24	SpeechAnim *
+004088e8	param_1	FontEntry *
+0040f83b	param_1	PartEntry *
+00411590	param_2	OMTrinket *
+0041234c	param_1	NumberListener *
+00412387	param_1	NumberListener *
+0041dff7	param_1	FidgetGroup *
+0040facd	param_2	OMTrinket *
+00410180	param_2	OMTrinket *
+00420ee7	param_1	RAction *
+00420f89	param_1	RAction *
+00420fb4	param_1	RAction *
+004210ff	param_1	RAction *
+00422939	param_1	RAnswer *
+00422aec	param_1	RAnswer *
+00422ebe	param_1	RAnswer *
+0042bfea	param_1	RAnswer *
+0042c462	param_1	RContainer *
+0042c47a	param_1	RContainer *
+0042c4d6	param_1	RContainer *
+0042c775	param_1	RAnswer *
+0042d981	param_1	RAnswer *
+0044c7e5	param_2	OMIStream *
+00469120	param_2	OMIStream *
+0047c9d5	param_2	OMIStream *
+0047cbbb	param_1	OMIStream *
+00474d4f	param_2	OMIStream *
+00474af3	param_2	OMIStream *
+0044e657	param_1	IDirectDrawSurface *
+0044e657	param_3	ListIterator *
+0044c7e5	param_2	OMIStream *
+0046439f	param_3	OMMenu *
+0046e8dd	param_1	OMTrinket *
+0046e8dd	param_2	OMTrinket *
+00468614	param_2	OMFont *
+00462124	param_1	OMResModule *
+00462267	param_1	OMResModule *
+0043cf42	this	RTextButton *
+0042db00	param_1	PuzzleText *
+004059b3	param_1	AssessProblem *
+0040cfa0	param_1	OMRect *
+0040cfc0	param_1	OMRect *
+00447f01	param_2	OMRect *
+0044fab9	param_2	OMRect *
+0040d070	param_2	OMColor *
+0043d160	param_2	OMColor *
+0043e1fd	param_2	OMColor *
+0044ac60	param_2	OMColor *
+0044ac60	ret	OMColor *
+00452290	param_2	OMColor *
+00452290	ret	OMColor *
+004522c0	param_2	OMColor *
+004522c0	ret	OMColor *
+00456e0a	param_2	OMColor *
+00456edb	param_2	OMColor *
+00456edb	ret	OMColor *
+00456f79	param_2	OMColor *
+0045f6f8	param_2	OMColor *
+004686a3	param_2	OMColor *
+00468848	param_2	OMColor *
+00468dc0	param_2	OMColor *
+00468dc0	ret	OMColor *
+0046984a	param_2	OMColor *
+0046ef3e	param_1	OMColor *
+0046ef3e	param_2	OMColor *
+0045fe4f	param_2	OMPoint *
+0045c38e	param_4	byte *
+0045c428	param_4	byte *
+0045c4fd	param_4	byte *
+0045c5fb	param_4	byte *
+004012ec	puVar2	ActionClass *
+00401714	param_1	ActionEntry *
+0040169a	local_c	ActionEntry *
+004088fb	param_1	FontEntry *
+0040892d	param_1	FontEntry *
+00408a7d	puVar1	FontEntry *
+00408b24	puVar2	FontEntry *
+00408d27	puVar4	FontEntry *
+0040892d	param_2	FontKey *
+00408985	param_1	FontSubstitution *
+00408fba	puVar2	FontSubstitution *
+00409052	puVar2	FontSubstitution *
+004090ec	puVar2	FontSubstitution *
+004091c4	puVar2	FontSubstitution *
+0040925f	puVar2	FontSubstitution *
+004092fc	puVar2	FontSubstitution *
+004093d7	puVar3	FontSubstitution *
+004094be	puVar3	FontSubstitution *
+004095a7	puVar3	FontSubstitution *
+0040f0eb	local_c	PartEntry *
+0041204f	local_18	NumberListener *
+0041d633	local_14	FidgetEntry *
+0041d633	local_c	FidgetEntry *
+0042b806	puVar1	PuzzleAnswer *
+0042daa0	param_1	PuzzleAnswer *
+0042d9e6	param_1	int *
+00446726	param_1	int *
+004460d0	param_2	ListIterator *
+0047e9bd	param_2	AnimationStep *
+0047eb6d	param_2	AnimationStep *
+00483fe0	ret	IDirectDrawSurface *
+00448eb7	piVar2	IDirectDrawSurface *
+00450ff3	local_c4	IDirectDrawSurface *
+00450ff3	local_10c	OMChildWindow *
+00450ff3	local_f8	OMChildWindow *
+00450ff3	local_100	OMTextField *
+0044ab80	this	OMEvent *
+0044bc1d	param_1	StreamLocation *
+0044bc1d	ret	StreamLocation *
+00453c74	param_1	StreamLocation *
+00453c74	ret	StreamLocation *
+00466e87	param_1	StreamLocation *
+00466e87	ret	StreamLocation *
+00471e40	param_1	HotSpotEntry *
+00471e40	ret	HotSpotEntry *
+0046adc3	ret	ScriptObject *
+0045911b	_Buf1	SoundFileHeader *
+0045911b	local_24	RiffChunk *
+0045911b	local_28	RiffChunk *
+0046b4a3	piVar1	Callback *
+00401ba0	ret	Callback *
+00401d80	ret	Callback *
+00401ea0	ret	Callback *
+00403a20	ret	Callback *
+00403b00	ret	Callback *
+004045f0	ret	Callback *
+004046d0	ret	Callback *
+00405100	ret	Callback *
+004051e0	ret	Callback *
+00406770	ret	Callback *
+0040eb40	ret	Callback *
+0040ec70	ret	Callback *
+0040ed50	ret	Callback *
+00414950	ret	Callback *
+004166e0	ret	Callback *
+004167f0	ret	Callback *
+00418400	ret	Callback *
+0041cfb0	ret	Callback *
+0041f6d0	ret	Callback *
+00422100	ret	Callback *
+00423010	ret	Callback *
+00425cf0	ret	Callback *
+00427b30	ret	Callback *
+00428730	ret	Callback *
+00429750	ret	Callback *
+00429c10	ret	Callback *
+0042b4b0	ret	Callback *
+0042dff0	ret	Callback *
+00430ff0	ret	Callback *
+00439070	ret	Callback *
+0043aea0	ret	Callback *
+0043d040	ret	Callback *
+0043fba0	ret	Callback *
+00441020	ret	Callback *
+00442ab0	ret	Callback *
+00444cd0	ret	Callback *
+00445390	ret	Callback *
+00445d20	ret	Callback *
+00445e00	ret	Callback *
+004679d0	ret	Callback *
+00472090	ret	Callback *
+004721c0	ret	Callback *
+004790b0	ret	Callback *
+00479190	ret	Callback *
+0047b960	ret	Callback *
+00486460	ret	Callback *
+0047c9d5	local_8	OMIStream *
+0040116b	pvVar1	ActionClass *
+00448055	local_14	IDirectDraw *
+0044e657	local_c	OMMemCanvas *
+00458f52	local_14	OMWaveSound *
+0045b472	local_4c	OMWaveSound *
+0044a821	pvVar2	OMApp *
+0046b07c	puVar3	ScriptMember *
+004806ca	local_3c	int
+004806ca	local_64	int
+004806ca	local_18	int
+004806ca	local_54	int
+004806ca	local_24	int
+0040ce30	ret	OMColor *
+0043c5d5	puVar2	OMColor *
+0047ed81	ret	AnimationStep *
+0047e718	param_2	AnimationStep *
+004575eb	local_10	OMNFNTFont *
+00451fba	LVar2	OMChildWindow *
+0043e1fd	local_1c	short *
+004806ca	local_60	int
+004806ca	local_58	int
+004806ca	local_40	int
+004806ca	local_1c	int
+004012ec	param_1	char *
+004014f3	param_2	char *
+004018ec	param_2	char *
+00401916	param_2	char *
+00405b5c	param_2	char *
+00405b95	param_2	char *
+00405be5	param_2	char *
+004062ab	local_90	char[128]
+004090ec	param_2	char *
+004092fc	param_2	char *
+004093d7	param_1	char *
+004094be	param_1	char *
+004095a7	param_1	char *
+004095a7	param_4	char *
+0040af55	param_1	char *
+0040af55	local_314	char[256]
+0040af55	local_214	char[256]
+0040af55	local_114	char[256]
+0040b03e	param_2	char *
+0040b03e	local_110	char[256]
+0040b632	param_1	char *
+0040b648	param_1	char *
+0040b7f3	param_1	char *
+0040bb4f	local_108	char[256]
+0040bcfa	local_20c	char[256]
+0040bcfa	local_108	char[256]
+0040c041	param_1	char *
+0040c041	local_314	char[256]
+0040c041	local_214	char[256]
+0040c041	local_108	char[256]
+0040c136	local_204	char[256]
+0040c1d6	param_1	char *
+0040c1d6	local_110	char[256]
+0040fe1c	param_2	char *
+0040fe4d	param_2	char *
+0040fe74	param_2	char *
+0040fea3	param_2	char *
+0040ff96	param_2	char *
+0040ffb8	param_2	char *
+004137e4	param_6	char *
+0041403c	param_2	char *
+0041455f	param_2	char *
+00414587	param_2	char *
+004145b4	param_2	char *
+004145e1	param_2	char *
+00414609	param_2	char *
+0041462c	param_2	char *
+00414654	param_2	char *
+004146d4	param_2	char *
+004146f6	param_2	char *
+0041471e	param_2	char *
+0041475f	param_2	char *
+00414781	param_2	char *
+004161bf	param_2	char *
+004161e6	param_2	char *
+0041620e	param_2	char *
+00416235	param_2	char *
+00416266	param_2	char *
+0041628d	param_2	char *
+004162b4	param_2	char *
+004162e3	param_2	char *
+00416493	param_2	char *
+004164b7	param_2	char *
+004164d9	param_2	char *
+00416501	param_2	char *
+00416523	param_2	char *
+00417fce	param_2	char *
+00417ff6	param_2	char *
+0041801e	param_2	char *
+00418046	param_2	char *
+0041806e	param_2	char *
+00418097	param_2	char *
+004180c4	param_2	char *
+004180f1	param_2	char *
+0041811f	param_2	char *
+00418148	param_2	char *
+00418171	param_2	char *
+00418193	param_2	char *
+004181b5	param_2	char *
+004181d7	param_2	char *
+004181f9	param_2	char *
+0041821c	param_2	char *
+0041825e	param_2	char *
+004182a0	param_2	char *
+004182c3	param_2	char *
+0041b4ed	local_208	char[500]
+0041eebb	param_2	char *
+0041eee3	param_2	char *
+0041ef10	param_2	char *
+0041f0c9	param_2	char *
+0041f162	param_2	char *
+0041f18a	param_2	char *
+0042137c	local_1f8	char[500]
+00422cf9	param_2	char *
+00422d26	param_2	char *
+00422d4e	param_2	char *
+00422d7b	param_2	char *
+00422da8	param_2	char *
+00422dd0	param_2	char *
+00422df8	param_2	char *
+00422e33	param_2	char *
+00422e55	param_2	char *
+004239e4	param_2	char *
+004239e4	param_3	char *
+00423ac0	param_2	char *
+00423ac0	param_3	char *
+00423b93	param_2	char *
+00423c18	param_3	char *
+00423cb7	param_2	char *
+00423cb7	param_3	char *
+00423d72	param_2	char *
+00423d72	param_3	char *
+00423e14	local_114	char[256]
+00423f80	param_2	char *
+00424034	param_4	char *
+004240b4	param_2	char *
+00424355	local_48	char[32]
+004243ab	param_2	char *
+00424481	param_2	char *
+00424596	param_2	char *
+00424840	param_2	char *
+004248a6	param_2	char *
+00424904	local_44	char[64]
+00424934	local_44	char[64]
+00424d45	local_24	char[32]
+00424d95	local_24	char[32]
+00424de5	local_24	char[32]
+00424e35	local_108	char[256]
+00424f66	local_108	char[256]
+00425099	local_44	char[32]
+00425099	local_24	char[32]
+0042554c	local_44	char[32]
+0042554c	local_24	char[32]
+00425a3a	param_2	char *
+00425a3a	local_48	char[32]
+00425a3a	local_24	char[32]
+00425ac4	param_1	char *
+00425aef	local_24	char[32]
+00425b3a	param_1	char *
+00425b65	param_1	char *
+00425b8b	param_1	char *
+00425bb1	param_1	char *
+004265d8	local_44	char[32]
+004265d8	local_24	char[32]
+00426619	param_2	char *
+00426619	param_3	char *
+0042666e	local_104	char[256]
+004266ea	local_104	char[256]
+004269d6	param_3	char *
+004269d6	param_4	char *
+00426cc3	param_2	char *
+0042742c	param_2	char *
+0042744e	param_2	char *
+00427506	param_2	char *
+0042756e	param_2	char *
+00427590	param_2	char *
+00427676	param_2	char *
+00427698	param_2	char *
+0042796f	param_2	char *
+00427f39	param_2	char *
+004283cf	param_2	char *
+004283f2	param_2	char *
+00428430	param_2	char *
+0042846e	param_2	char *
+00428496	param_2	char *
+00428516	param_2	char *
+0042857a	param_2	char *
+0042859c	param_2	char *
+004285c4	param_2	char *
+004285ec	param_2	char *
+0042860e	param_2	char *
+00428c03	param_2	char *
+00429341	param_2	char *
+00429364	param_2	char *
+0042938f	param_2	char *
+004293b8	param_2	char *
+004293e5	param_2	char *
+00429412	param_2	char *
+0042943a	param_2	char *
+00429531	param_2	char *
+0042957d	param_2	char *
+0042959f	param_2	char *
+004295e8	param_2	char *
+00429631	param_2	char *
+0042a351	param_2	char *
+0042a7df	param_2	char *
+0042a808	param_2	char *
+0042a85b	param_2	char *
+0042a8ae	param_2	char *
+0042a901	param_2	char *
+0042a924	param_2	char *
+0042a977	param_2	char *
+0042a9b7	param_2	char *
+0042a9e6	param_2	char *
+0042aa0e	param_2	char *
+0042ab76	param_2	char *
+0042abda	param_2	char *
+0042b806	param_2	char *
+0042b806	param_3	char *
+0042b8a3	param_2	char *
+0042b95f	param_8	char *
+0042ba08	param_6	char *
+0042cdea	param_2	char *
+0042ce11	param_2	char *
+0042ce38	param_2	char *
+0042ce5f	param_2	char *
+0042ce84	param_2	char *
+0042cead	param_2	char *
+0042ced2	param_2	char *
+0042d0b1	param_2	char *
+0042d2fb	param_2	char *
+0042d3b1	param_2	char *
+0042d3d0	param_2	char *
+00430e3b	param_2	char *
+00430e60	param_2	char *
+00433dc2	local_a4	char[128]
+00433dc2	local_24	char[32]
+00433f0e	param_2	char *
+004369ce	param_2	char *
+004369f6	param_2	char *
+00436a1e	param_2	char *
+00437263	param_2	char *
+004372a5	param_2	char *
+004372fd	param_2	char *
+00437355	param_2	char *
+004373ad	param_2	char *
+004373d5	param_2	char *
+004373fd	param_2	char *
+00437435	param_2	char *
+00437435	local_14	char[16]
+0043746b	param_2	char *
+00437c36	param_1	char *
+00437c61	param_2	char *
+00437ca1	local_28	char[32]
+00439ea6	param_2	char *
+00439f60	param_2	char *
+0043ac47	param_2	char *
+0043ac6e	param_2	char *
+0043ac97	param_2	char *
+0043acbf	param_2	char *
+0043ace7	param_2	char *
+0043ad0f	param_2	char *
+0043ad32	param_2	char *
+0043ad54	param_2	char *
+0043ad76	param_2	char *
+0043b192	param_2	char *
+0043bd44	param_2	char *
+0043bdd4	param_2	char *
+0043d380	param_2	char *
+0043d3b0	param_2	char *
+0043d96f	param_2	char *
+0043d96f	local_28	char[16]
+0043e491	param_2	char *
+0043e900	param_2	char *
+0043e92a	param_2	char *
+0043e951	param_2	char *
+0043e978	param_2	char *
+0043e99f	param_2	char *
+0043e9c6	param_2	char *
+0043e9e8	param_2	char *
+0043ea0f	param_2	char *
+0043ea3e	param_2	char *
+0043eb12	param_2	char *
+0044061f	param_3	char *
+00440c9d	param_2	char *
+00440cc6	param_2	char *
+00441cf3	param_2	char *
+00441d15	param_2	char *
+00441d90	param_2	char *
+00441dfc	param_2	char *
+00441e37	param_2	char *
+00441ea8	param_2	char *
+00441ee4	param_2	char *
+00441f17	param_2	char *
+00441f3c	param_2	char *
+0044209e	param_2	char *
+004420fc	param_2	char *
+00442243	param_2	char *
+004422a6	param_2	char *
+004437c5	local_38	char[32]
+00443f78	local_28	char[32]
+00444894	local_44	char[64]
+00444e30	param_2	char *
+00445604	param_2	char *
+00445898	param_3	char *
+00445898	param_4	char *
+00446636	param_1	char *
+00448610	param_2	char *
+0044b540	param_2	char *
+0044bc1d	param_2	char *
+0044bfc0	local_24	char[20]
+0044c5b3	param_3	char *
+0044ce80	param_2	char *
+0044ce80	param_3	char *
+0044ce80	param_4	char *
+0044ce80	param_5	char *
+0044d3a3	param_3	char *
+0045027c	param_2	char *
+0045310c	param_3	char *
+0045310c	param_4	char *
+00454054	param_2	char *
+0045693a	param_4	char *
+0045e283	param_3	char *
+0046065b	param_1	char *
+0046078d	param_1	char *
+0046078d	param_2	char *
+004608d9	param_1	char *
+004609e9	param_1	char *
+004609e9	param_2	char *
+00460b13	param_1	char *
+00460b80	param_1	char *
+00460be6	param_1	char *
+00460c3c	param_1	char *
+00460d4c	param_1	char *
+00460df1	param_2	char *
+00461078	param_2	char *
+00461078	param_3	char *
+00461f2c	param_2	char *
+00462b10	param_2	char *
+0046566f	param_1	char *
+0046571d	param_1	char *
+004659cc	param_2	char *
+00465c3f	param_1	char *
+00466850	param_3	char *
+00467599	param_3	char *
+0046a9c5	param_1	char *
+0046a9c5	local_108	char[128]
+0046a9c5	local_84	char[128]
+0046aea7	param_2	char *
+0046aea7	local_104	char[256]
+0046b900	param_2	char *
+0046cdd0	param_2	char *
+0046d751	local_94	char[128]
+0046d907	local_90	char[128]
+00471bf0	param_2	char *
+00471c1b	param_2	char *
+00471c46	param_2	char *
+00471c71	param_2	char *
+00471c9f	param_2	char *
+00471ccd	param_2	char *
+00471cf8	param_2	char *
+00471dae	param_2	char *
+00472d00	param_2	char *
+00472d30	param_2	char *
+00472d60	param_2	char *
+00472d90	param_2	char *
+00472dc0	param_2	char *
+00472f10	param_2	char *
+00472f40	param_2	char *
+00473260	param_5	char *
+004744e4	param_2	char *
+00474ec8	param_2	char *
+00475527	param_1	char *
+00475c86	local_118	char[256]
+00477d39	local_88	char[128]
+004789b0	param_2	char *
+00478b40	param_2	char *
+0047b525	param_2	char *
+0047bfcc	param_2	char *
+0047c06a	param_2	char *
+0047c13f	param_2	char *
+00483f80	param_2	char *
+00483fb0	param_2	char *
+004840a0	param_2	char *
+004840d0	param_2	char *
+00484100	param_2	char *
+00484140	param_2	char *
+00484200	param_2	char *
+00484230	param_2	char *
+00485fde	param_2	char *
+004865b0	param_2	char *
+00486600	param_2	char *
+00486670	param_2	char *
+004866c0	param_2	char *
+00486710	param_2	char *
+00486760	param_2	char *
+00487c26	local_84	char[128]
+004884f5	param_2	char *
+00405cf1	ret	int
+00405d33	ret	char *
+00412580	ret	void *
+0041d1f0	ret	int
+00410124	ret	int
+004100ca	ret	int
+0043fae0	ret	void *
+00441d58	ret	int
+00405890	ret	IdleTask *
+0044aae0	ret	int
+0044b110	ret	int
+00468550	ret	int
+00409840	ret	void *
+00471fa0	ret	void *
+00478ff0	ret	void *
+00485460	ret	void *
+004865e0	ret	int
+00430b11	piVar4	RAction *
+0046b29b	piVar1	ScriptVerb *
+0046b439	piVar1	ScriptProperty *
+00408d27	puVar4	FontEntry *
+0040cfa0	this	OMRect *
+0040cfc0	this	OMRect *
+00471e40	this	HotSpotEntry *

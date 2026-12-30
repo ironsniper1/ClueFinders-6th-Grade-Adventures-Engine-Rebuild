@@ -1,0 +1,32 @@
+// Ghidra cannot decompile this function: it uses the maths chip's stack in a way Ghidra rejects.
+// The version below was written by hand from the machine code. It is not Ghidra output, and it
+// describes what the code does instead of following it instruction by instruction.
+// It is the core of pow() from Microsoft's C runtime library, not game code.
+/*
+double CRT::_CIpow_core(double x, double y)
+{
+  // The caller's maths-chip mode is saved. If it is not the usual one, a standard mode is loaded.
+  if (controlWord != 0x27f) loadMaskedControlWord(controlWord);
+
+  if (either x or y is infinite or not a number) {
+    if (either is not a number) return x + y;              // reported as a maths error
+    return _powhlp(x, y);                                  // the infinite cases
+  }
+  if (x == 0.0) {
+    if (y == 0.0) return 1.0;
+    kind = classifyIntegerST0(y);                          // 0 fraction, 1 odd, 2 even
+    if (y < 0.0) return infinity;                          // negative if x is -0.0 and y is odd; "divide by zero"
+    return (x is -0.0 && kind == 1) ? -0.0 : 0.0;
+  }
+  negate = false;
+  if (x < 0.0) {
+    kind = classifyIntegerST0(y);
+    if (kind == 0) return notANumber;                      // negative number to a fractional power; "domain error"
+    negate = (kind == 1);
+    x = -x;
+  }
+  result = _ffexpm1(y * log2(x));                          // 2 to the power of (y * log2(x))
+  if (negate) result = -result;
+  return scaleResult(result);                              // reports results that are too large or too small
+}
+*/

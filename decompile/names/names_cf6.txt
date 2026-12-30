@@ -1,0 +1,1957 @@
+# u <start> <module>   m: source-file regions
+u 401000 DebugLog
+u 403b00 Game
+u 406600 SoundFX
+u 4078b0 PlsDll
+u 408000 GameResources
+u 409600 DisplaySetup
+u 40a000 GameApp
+u 40b3e0 RAnimation
+u 40dfe0 RAOPath
+u 411310 RCharacter
+u 416c40 RLevelData
+u 417b50 RDatasetBank
+u 4198e0 REvent
+u 41a6b0 RFractionMath
+u 41afb0 RHotSpot
+u 41b720 RLedger
+u 421ef0 RList
+u 422a40 RMultiTrinket
+u 425600 RTimer
+u 425e50 RAction
+u 427e60 AnimAction
+u 428c40 CharacterAction
+u 429ba0 DelayAction
+u 42a6e0 MoveAction
+u 42bc80 MovieAction
+u 42c2f0 RCompositeAction
+u 42c7e0 RQueue
+u 42d070 RRandomAction
+u 42d770 SoundAction
+u 42dd70 VerbAction
+u 42ef00 CharacterQueueAction
+u 430160 RDatFile
+u 431950 RSelList
+u 436050 WorldPort
+u 437300 Paragraph
+u 43b3e0 Locket
+u 43d510 RTextID
+u 43da40 Bridge
+u 440fb0 RFraction
+u 4442c0 EPALine
+u 444a80 EPAMatch
+u 447b00 OMChildWindow
+u 449eb0 OMCanvas
+u 44bfe0 OMRegion
+u 44c4d0 OMApp
+u 44c8b0 OMRect
+u 44cc50 OMCursor
+u 44d010 OMMainWindow
+u 44f900 OMMemCanvas
+u 450200 OMSysFont
+u 450490 OMNFNTFont
+u 450a80 OMTTFont
+u 451190 OMIStreamFile
+u 451910 OMPalette
+u 452410 OMWaveSound
+u 455e40 OMResource
+u 457c70 OMResourceFile
+u 4586c0 OMIStreamDLL16
+u 45a1a0 OMWndCanvas
+u 45ae30 OMDib
+u 45b300 OMResModule
+u 45c140 OMIStreamRes
+u 45c680 OMIStream
+u 45d200 DebugConsole
+u 45dc00 ScriptEngine
+u 462c40 ScriptObject
+u 464330 OMWorldView
+u 464470 OMTrinketWorld
+u 466ba0 OMTrinket
+u 468b50 OMAnimation
+u 470100 RSmackerMovie
+u 472110 ScriptToken
+u 472ab0 RPButton
+u 4738c0 OMTrinketDialog
+u 475980 RVText
+u 476080 OMDragCursor
+u 476a40 RText
+u 4784e0 ScriptValue
+u 47a7f0 OMButton
+u 47b500 RTBitmap
+u 47bfa0 CRT
+u 488f10 OMIStreamMem
+# vtables
+v 48f480 FunctionCallback
+v 48f494 Callback
+v 48f4a8 GameWorld
+v 48f554 GameWorldView
+v 48f768 RAOPath
+v 48f964 RCharacter
+v 48f9d0 DatasetEntry
+v 48f9dc DatasetFilter
+v 48f9e8 RDatasetBank
+v 48fd00 RAction
+v 48fd24 ActionGroup
+v 48fd80 AnimAction
+v 48fda4 PlayAnimAction
+v 48fdf0 CharacterAnimAction
+v 48fe14 CharacterSpeechAction
+v 48fe38 CharacterSayNumberAction
+v 48fe98 DelayAction
+v 48febc RandomDelayAction
+v 48ff08 MoveXAction
+v 48ff2c MoveYAction
+v 48ff50 MoveXYAction
+v 48ffb0 MovieAction
+v 4900ac SoundAction
+v 4900e4 VerbAction
+v 490108 PropertyAction
+v 490154 HideCharacterAction
+v 490178 ShowCharacterAction
+v 49019c PauseQueueAction
+v 4901c0 ResumeQueueAction
+v 4909dc OMChildWindow
+v 490a20 ListBase
+v 490a24 OMCanvas
+v 490a58 OMCursor
+v 490c18 OMMainWindow
+v 490c54 OMMemCanvas
+v 490c80 OMSysFont
+v 490cac OMFont
+v 490cd8 OMNFNTFont
+v 490d04 OMTTFont
+v 490d30 OMIStreamFile
+v 490d44 OMIStream
+v 490d60 OMSound
+v 490da0 OMWaveSound
+v 490de0 OMResourceSource
+v 490df0 OMDll16ResourceSource
+v 490e00 OMIStreamDLL16
+v 490e14 OMWndCanvas
+v 490e40 OMIStreamRes
+v 490e98 ScriptSignal
+v 490eac ScriptMember
+v 490ec0 ScriptObject
+v 490ed0 ScriptProperty
+v 490ee4 ScriptVerb
+v 490ef8 OMWorldView
+v 490f18 OMTrinketWorld
+v 490fb0 OMTrinket
+v 491568 DialogTrinket
+v 49189c DragCursorBase
+v 4919e0 DragCursor
+v 4919fc DragCursorTrinket
+v 4918b8 DragCursorTrinketBase
+v 491c50 OMButton
+v 491d5c RTStaticText
+v 492728 OMIStreamMem
+# hierarchy child parent
+p GameWorld OMTrinketWorld
+p OMTrinketWorld OMChildWindow
+p GameWorldView OMWorldView
+p RSimpleLine OMTrinket
+p RHotSpot OMTrinket
+p RList OMTrinket
+p RTBitmap OMTrinket
+p RText OMTrinket
+p RVText RText
+p RTextID RText
+p RSelList OMTrinket
+p RFraction OMTrinket
+p RChemical OMTrinket
+p REquText OMTrinket
+p EPALine OMTrinket
+p RSmackerMovie OMTrinket
+p DragCursorTrinket OMTrinket
+p DragCursorTrinketBase OMTrinket
+p OMTrinketDialog OMTrinket
+p OMButton OMTrinket
+p OMAnimation OMTrinket
+p RAnimation OMAnimation
+p RPButton OMAnimation
+p OMTrinket ScriptObject
+p RAction ScriptObject
+p ActionGroup RAction
+p RCompositeAction ActionGroup
+p RQueue ActionGroup
+p RRandomAction ActionGroup
+p AnimAction RAction
+p PlayAnimAction RAction
+p CharacterAnimAction RAction
+p CharacterSpeechAction RAction
+p CharacterSayNumberAction RAction
+p DelayAction RAction
+p RandomDelayAction RAction
+p MoveXAction RAction
+p MoveYAction RAction
+p MoveXYAction RAction
+p MovieAction RAction
+p SoundAction RAction
+p VerbAction RAction
+p PropertyAction RAction
+p HideCharacterAction RAction
+p ShowCharacterAction RAction
+p PauseQueueAction RAction
+p ResumeQueueAction RAction
+p RAOPath ScriptObject
+p RLine RAOPath
+p RBounce RAOPath
+p RCurve RAOPath
+p RCharacter ScriptObject
+p RCliffData ScriptObject
+p RNestData ScriptObject
+p RDatasetBank ScriptObject
+p REvent ScriptObject
+p RFractionMath ScriptObject
+p RLedger ScriptObject
+p RMultiTrinket ScriptObject
+p RTimer ScriptObject
+p RDatFile ScriptObject
+p WorldPort ScriptObject
+p Paragraph ScriptObject
+p Locket ScriptObject
+p Bridge ScriptObject
+p EPAMatch ScriptObject
+p OMMemCanvas OMCanvas
+p OMWndCanvas OMCanvas
+p OMSysFont OMFont
+p OMNFNTFont OMFont
+p OMTTFont OMFont
+p OMIStreamFile OMIStream
+p OMIStreamDLL16 OMIStream
+p OMIStreamRes OMIStream
+p OMIStreamMem OMIStream
+p OMWaveSound OMSound
+p OMDll16ResourceSource OMResourceSource
+p DialogTrinket OMTrinket
+p RTStaticText OMTrinket
+p ScriptSignal ScriptMember
+p ScriptProperty ScriptMember
+p ScriptVerb ScriptMember
+# slots by class
+s ScriptObject deletingDestructor clone getDescription registerScriptInterface
+s RAction deletingDestructor clone getDescription registerScriptInterface stop getActionType pause resume start
+s OMTrinket deletingDestructor clone getDescription registerScriptInterface getDrawCount isAnimation addToDirtyRegion invalidate setOpenHandCursor setGrabCursor setAttribute snapshotRegion hitTest intersectsTrinket overlapsTrinket intersectsRegion containsRect getRect resortByZ setX getX setY getY moveTo getPosition setZ getZ bringToFront sendToBack setVisible isVisible setTouchy isTouchy setMovable isMovable setTracking isTracking show hide enableTouch disableTouch beginDrag endDrag fireMouseDown fireMouseUp fireDblClick fireFlyOn fireFlyOff firePlace fireDrop applyPendingMove offsetBy offsetTo markDirty redrawInRegion eraseInRegion refreshPalette setRect copyRectFrom unionRegion setRegion setUserTag step draw drawIfVisible constrainMove resetCursor
+s OMAnimation - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - stepSequence drawFrame - - - showSequenceFrame startFrameSounds isOpaqueAt drawClipped drawTransparent drawToCanvas invalidateFrame invalidateRect invalidateAt invalidateRectAt drawFrameClipped drawFrameTransparent restartSequence play resumeFromPause pause pauseSounds resumeSounds setDrawDirection insertSequence deleteSequence gotoVisibleFrame deleteStep appendStep setStep appendStepAt insertStep addWaveSync setPaused setFrameDelay attachWaveAtSync attachWaveList attachWavesToAll stopAttachedSounds isSequenceModified
+s OMTrinketWorld deletingDestructor onActivate onClose onDeactivate onPaint onKeyDown onKeyUp onMaximize onMinimize onDblClick onMouseDown onMouseMove onMouseUp onMoved onRestore onSized onIdle drawBackground flushDirty handleMouseDown handleMouseUp handleMouseMove handleDblClick setBackdrop repaintBackdrop addDirtyRegion pauseAll restoreDirtyRegions stepAndDraw drawBackdropRegion renderDirtyRegion setScrollOrigin findTrinketAt
+s OMChildWindow deletingDestructor onActivate onClose onDeactivate onPaint onKeyDown onKeyUp onMaximize onMinimize onDblClick onMouseDown onMouseMove onMouseUp onMoved onRestore onSized onIdle
+s OMCanvas getClassName getHeight getWidth setPalette deletingDestructor lockDC releaseDC selectClip unselectClip updateColorTable realizePalette
+s OMFont deletingDestructor getAscent getDescent getLeading getTextWidth getSize getStyle getTextRect setSize setStyle getClassName
+s OMIStream getClassName deletingDestructor open close clone
+s OMSound deletingDestructor getClassName play stop allocateBuffers freeBuffers setVolume getVolume getDuration pause resume fireStart fireFinish fireLoop fireStop waitForBuffers
+s OMMainWindow deletingDestructor onDestroy onActivate onClose onDeactivate onIdle onMaximize onMinimize onBeforeMessage onAfterMessage onMoved onLeaveForeground onRestore onSized onEnterForeground
+s OMCursor deletingDestructor apply onMouseDown onMouseUp onMouseMove hide show
+s OMResourceSource deletingDestructor openStream listTypes listResources
+s ScriptMember clone setValue getValue invoke deletingDestructor
+s OMWorldView deletingDestructor draw onStart getCanvas onStop onIdle drawRegion refresh
+s FunctionCallback invokeWith invoke
+s Callback invokeWith invoke clone setTarget getTarget
+# families: name by identical code; {d}=first global used {c}=class/module
+h 402830 {c}::deletingDestructor
+h 403a2f {c}::staticInit_list_{d}
+h 403a3e {c}::staticInit_atexit_{d}
+h 403a20 {c}::staticInit_{d}
+h 402990 {c}::MethodCallback::clone
+h 402b00 {c}::MethodCallback::copyConstruct
+h 402940 {c}::MethodCallback::MethodCallback
+h 40cb80 {c}::MethodCallback::MethodCallback_withArg
+h 402fd0 {c}::List::addSorted
+h 403080 {c}::List::addFirst
+h 403130 {c}::List::addHead
+h 4031f0 {c}::List::addTail
+h 403370 {c}::ListIterator::insertAfterCurrent
+h 4032f0 {c}::ListIterator::insertAfter
+h 447b40 {c}::staticInit_atexit_{d}
+h 447b00 {c}::staticInit_{d}
+h 447b10 {c}::staticInit_list_{d}
+h 447b50 {c}::staticDtor_list_{d}
+h 447c10 {c}::staticDtor_list_{d}
+h 44e3f0 {c}::staticDtor_list_{d}
+h 404a40 {c}::List::forEach
+h 4049a0 {c}::List::forEachItem
+h 408bb0 {c}::List::forEachItemWith
+h 429c6a {c}::~{c}
+h 403720 {c}::List::~List
+h 403740 {c}::List::clear
+h 462360 {c}::cloneCallback
+h 4078ef {c}::staticInit_{d}
+h 409090 {c}::ListIterator::current
+h 40880e {c}::loadAnimationResource
+h 4073f0 {c}::ListIterator::postIncrement
+h 4108a0 {c}::ListIterator::next
+h 44cc60 {c}::staticDtor_{d}
+# direct names
+462c40 ScriptClass::registerClass
+462590 ScriptObject::fireSignal
+463020 ScriptObject::setCloneSource ?
+463390 ScriptObject::addMember
+463520 ScriptObject::removeSignal
+463630 ScriptObject::findProperty
+463710 ScriptObject::ScriptObject
+463780 ScriptObject::~ScriptObject
+463820 ScriptObject::registerProperty
+463a40 ScriptObject::registerVerb
+463bf0 ScriptObject::registerPlayVerb
+463ca0 ScriptObject::registerSignal
+4639e0 ScriptProperty::~ScriptProperty
+463bd0 ScriptVerb::~ScriptVerb
+462530 ScriptSignal::~ScriptSignal
+462620 ScriptEngine::rewindArguments
+462630 ScriptEngine::nextArgument
+47bfa8 stringToInt
+47bfb3 operator_delete
+47cb90 formatString
+47c561 registerAtExit
+47c3a2 pureVirtualCall
+47c89f constructArray
+47e066 freeMemory
+47e0ae reallocMemory
+47e5fa closeFileHandle
+4883b0 compareStringsNoCase
+402eb0 getRectHeight
+402e90 getRectWidth
+4108d0 noOp
+43b3b0 returnZero
+410bd0 returnZero_410bd0
+468660 noOp_468660
+47b900 noOp_47b900
+47b910 returnConstant_47b910
+401420 Callback::Callback
+4012d0 FunctionCallback::FunctionCallback
+4013e0 FunctionCallback::copyConstruct
+401440 GameWorld::GameWorld
+4015c3 GameWorld::~GameWorld
+402a00 Callback::getTarget
+464600 OMTrinketWorld::OMTrinketWorld
+465140 OMTrinketWorld::~OMTrinketWorld
+447c80 OMChildWindow::OMChildWindow
+4481c0 OMChildWindow::~OMChildWindow
+448f80 OMChildWindow::windowProc
+44d040 OMMainWindow::OMMainWindow
+44d530 OMMainWindow::~OMMainWindow
+44e440 OMMainWindow::windowProc
+44e080 OMMainWindow::readProductNameAndVersion
+44e1b0 OMMainWindow::findDirectDrawDevice
+44a0e0 getMousePosition
+44a160 postToWindows ?
+44a390 OMCanvas::~OMCanvas
+44a440 OMCanvas::copyBits
+44b0c0 OMCanvas::copyBitsClipped ?
+44f970 OMMemCanvas::OMMemCanvas
+44fbf0 OMMemCanvas::~OMMemCanvas
+45a1a0 OMWndCanvas::OMWndCanvas
+45a2c0 OMWndCanvas::~OMWndCanvas
+45aa60 OMWndCanvas::setCursorObject
+45ae30 OMDib::loadBitmapResource
+450200 OMSysFont::OMSysFont
+4502d0 OMSysFont::~OMSysFont
+450490 OMNFNTFont::OMNFNTFont
+4504f0 OMNFNTFont::~OMNFNTFont
+450a80 OMTTFont::OMTTFont
+450db0 OMTTFont::~OMTTFont
+4511c0 OMIStreamFile::OMIStreamFile
+451340 OMIStreamFile::copyConstruct
+451410 OMIStreamFile::~OMIStreamFile
+452960 OMWaveSound::OMWaveSound
+452ce0 OMWaveSound::~OMWaveSound
+452590 OMSound::OMSound
+455390 OMSound::~OMSound
+456350 OMResourceSource::OMResourceSource
+456480 OMResourceSource::~OMResourceSource
+456b90 OMDll16ResourceSource::OMDll16ResourceSource
+456c10 OMDll16ResourceSource::~OMDll16ResourceSource
+455fc0 OMResource::load
+4586f0 OMIStreamDLL16::OMIStreamDLL16
+458910 OMIStreamDLL16::copyConstruct
+458a40 OMIStreamDLL16::~OMIStreamDLL16
+458b90 OMIStreamDLL16::listResources
+458c70 OMIStreamDLL16::listTypes
+45c140 OMIStreamRes::OMIStreamRes
+45c2b0 OMIStreamRes::copyConstruct
+45c360 OMIStreamRes::~OMIStreamRes
+45c580 OMIStreamRes::findResource
+45c680 OMIStream::OMIStream
+45c7d0 OMIStream::seek
+488f10 OMIStreamMem::OMIStreamMem
+488f70 OMIStreamMem::copyConstruct
+488fa0 OMIStreamMem::~OMIStreamMem
+45df40 DebugConsole::writeLine
+45e020 ScriptEngine::runFrame ?
+45e310 ScriptEngine::step ?
+45f5f0 ScriptEngine::loadScriptFile
+45fb60 ScriptEngine::pushCallFrame
+45fb90 ScriptEngine::popCallFrame
+460020 ScriptEngine::readQuotedString
+460230 ScriptEngine::executeStatement
+4618d0 ScriptEngine::processInclude
+461f50 ScriptEngine::evaluateExpression
+472620 ScriptToken::evaluateExpression
+472a00 ScriptToken::intern
+472a60 ScriptToken::getByIndex
+4723a0 ScriptToken::createBuiltIns
+479320 ScriptValue::setInteger
+4793b0 ScriptValue::setString
+479600 ScriptValue::getString
+479ce0 ScriptValue::toInteger
+47a750 ScriptValue::toString
+464330 OMWorldView::OMWorldView
+464370 OMWorldView::~OMWorldView
+403630 GameWorldView::GameWorldView
+403960 GameWorldView::~GameWorldView
+466eb0 OMTrinket::OMTrinket
+467180 OMTrinket::copyConstruct
+467530 OMTrinket::~OMTrinket
+469b10 OMAnimation::~OMAnimation
+46f070 OMAnimation::getFrameProperty
+46f090 OMAnimation::setSequenceProperty
+46f100 OMAnimation::setDrawDirectionProperty
+469040 OMAnimation::setParamProperty
+46eb50 OMAnimation::setSoundOnProperty
+46edb0 OMAnimation::doForever
+468590 OMTrinket::doPlace
+4685f0 OMTrinket::doOffset
+468450 OMTrinket::getX_property
+468700 OMTrinket::setZProperty
+468720 OMTrinket::setVisibleProperty
+468740 OMTrinket::setMovableProperty
+468760 OMTrinket::setTouchyProperty
+468780 OMTrinket::setTrackingProperty ?
+468670 OMTrinket::MethodCallback::MethodCallback_withArg
+4686a0 OMTrinket::MethodCallback::clone
+46fbd0 OMAnimation::MethodCallback::MethodCallback_withArg
+477cf0 RText::getCenter
+477f10 RText::setColorIndex
+4780f0 RText::setPointX
+478120 RText::setPointY
+478150 RText::setTextProperty
+478160 RText::setUserData
+4781c0 RText::setWrap
+478460 RText::MethodCallback::MethodCallback
+478490 RText::MethodCallback::MethodCallback_withArg
+4784e0 RText::MethodCallback::clone
+475580 invokeMethodCallbackWith
+4784c0 invokeMethodCallback
+478520 MethodCallback::setTarget
+478530 MethodCallback::getTarget
+42b8e0 MethodCallback::invokeWith
+443820 MethodCallback::invoke
+40ccb0 MethodCallback::invoke_40ccb0
+4449e0 MethodCallback::setTarget_4449e0
+402ae0 MethodCallback::getTarget_402ae0
+425e8f RAction::RAction
+425ed7 RAction::~RAction
+426146 RAction::isRunning
+426094 RAction::finish
+44bff0 OMRegion::create ?
+44c060 OMRegion::unionWith
+44c0b0 OMRegion::setFromRect
+44c1a0 OMRegion::createFromRect
+44c2a0 OMRegion::intersects
+44c420 OMRegion::unionRegions
+44c8e0 OMRect::set
+44c930 OMRect::copy
+44c9a0 OMRect::contains ?
+44c9e0 OMRect::equals
+44cb50 OMRect::intersect
+44c6f0 OMApp::registerStartupPair ?
+44cca0 OMCursor::OMCursor
+44cde0 OMCursor::destroyMembers
+44ce10 OMCursor::~OMCursor
+44cfb0 OMCursor::setShown
+448c60 OMChildWindow::detachCursor
+457b40 OMSoundQueue::play ?
+46a6d0 OMAnimation::attachSyncWave
+46bc40 OMAnimation::selectSequence
+46bca0 OMAnimation::gotoStep
+46bd70 OMAnimation::countVisibleFrames
+46bf90 OMAnimation::drawPackedTransparent
+46bfc0 OMAnimation::drawPackedClipped
+46c490 OMAnimation::blitRleTransparent
+46cd90 OMAnimation::blitRleClipped
+468170 constrainToRect
+4644f0 OMTrinketWorld::updateHoverTrinket
+464490 OMTrinketWorld::trinketContainsPoint
+466280 OMTrinket::refreshIfVisible ?
+4687c0 OMTrinket::drawIfDirty ?
+453010 OMWaveSound::openDevice
+454740 OMWaveSound::startMixer ?
+454850 OMWaveSound::mixNextBuffer
+455d70 OMWaveSound::removeFromList ?
+455e10 OMWaveSound::findInList
+415150 List::List
+421930 ListNode::ListNode
+4073c0 ListIterator::ListIterator
+410b50 ListIterator::first
+4270d0 ListIterator::advance
+4037f0 deleteItem
+4063b0 OMRegionPair::construct ?
+43b180 lowWord
+402c50 highWord
+40d490 OMRegion::containsRect
+410c10 OMRegion::containsPoint
+
+401000 DebugLog::registerCommands
+401027 DebugLog::write
+4010ef DebugLog::setLevel
+4011b0 DebugLog::close
+4011f0 DebugLog::open
+4012a9 DebugLog::cmdSetDebugLevel
+401370 FunctionCallback::clone
+401654 GameWorld::refreshNow
+401696 GameWorld::stepWipeTransition
+4018e4 GameWorld::stepSplitTransition
+401b9c GameWorld::finishTransition
+401cc9 GameWorld::showScene
+401fb2 GameWorld::startWipeTransition
+402409 GameWorld::isTransitionAreaEmpty
+4024ec GameWorld::stopTransitionTask
+402557 GameWorld::invalidateAll
+4025df GameWorld::clearTransitionCallback
+402608 GameWorld::startSplitTransition
+402890 constructArrayForward
+4028c0 OMColor::OMColor
+402900 OMColor::setBlackWithIndex
+402bc0 OMPoint::clear
+402bf0 OMPoint::assign
+402c30 OMPoint::set
+402d00 OMRegion::constructFromPointSize
+402d80 OMRegion::constructFromRect
+402dc0 OMRegion::destroy
+402de0 OMRegion::isValid
+402e40 OMCanvas::copyBitsRect
+402f10 OMCanvas::setForeColor
+402f40 OMCanvas::setBackColor
+402f80 IdleTaskList::addUnique
+403350 IdleTaskList::removeTask
+403510 OMMainWindow::setFlags
+403530 OMMainWindow::clearFlags
+403610 OMTrinketWorld::getCurrentDirtyRegion
+403a9e FontCache::destroyFontEntry
+403af2 FontCache::destroySubstitution
+403b37 FontCache::releaseFont
+403bcb FontCache::matchFontById
+403bfd FontCache::matchFontByNameSizeStyle
+403c55 FontCache::matchSubstitutionByFont
+403c83 FontCache::matchSubstitutionById
+403cb5 FontCache::matchSubstitutionByName
+403d0d FontCache::shutDown
+403d4d FontCache::acquireFont
+403df4 FontCache::acquireFontById
+403ff7 FontCache::acquireFontByName
+404217 FontCache::resolveSubstitution
+40428a FontCache::substituteFontWithFont
+404322 FontCache::substituteFontWithId
+4043bc FontCache::substituteFontWithName
+404494 FontCache::substituteIdWithFont
+40452f FontCache::substituteIdWithId
+4045cc FontCache::substituteIdWithName
+4046a7 FontCache::substituteNameWithFont
+40478e FontCache::substituteNameWithId
+404877 FontCache::substituteNameWithName
+404c90 List::remove
+404fe0 ListIterator::find
+405590 Game::startUp
+405660 Game::openScriptStream
+4056d5 Game::deleteScriptEngine
+405713 Game::registerCommands
+405926 Game::cmdPauseMovie
+405962 Game::cmdGoToBlack ?
+405b88 Game::cmdScene
+405c03 Game::cmdSceneCursor
+405c28 Game::cmdRandom
+405d6a Game::onScriptIdle ?
+405d85 Game::onScriptStateChanged ?
+405db1 Game::cmdStamp
+405f6a Game::cmdPauseEverything
+405ff3 Game::cmdResumeEverything
+40605a Game::cmdOverlaps
+4061da Game::cmdDivisionSymbol
+40621b Game::cmdFileExists ?
+4062de Game::cmdDeleteFile ?
+406500 ScriptEngine::requestStop ?
+406644 SoundFX::playSound
+40676a SoundFX::shutDown
+406837 SoundFX::registerCommands
+406929 SoundFX::cmdDefaultVolume
+406941 SoundFX::onSoundFinished
+40699f SoundFX::destroySound
+406a15 SoundFX::cmdStartBackgroundMusic
+406b24 SoundFX::startBackgroundMusic
+406ce6 SoundFX::fadeBackgroundMusic
+406e29 SoundFX::cmdStopBackgroundMusic
+407036 SoundFX::cmdPauseBackgroundMusic
+407056 SoundFX::pauseBackgroundMusic
+407086 SoundFX::cmdResumeBackgroundMusic
+4070ab SoundFX::toggleBackgroundMusic
+40712d SoundFX::cmdPlaySFX
+40718a SoundFX::cmdStopSFX
+4071ff SoundFX::cmdStopAllSFX
+407330 List::clearAndFree
+407460 OMPoint::copy
+4078f9 List::constructIteratorAtHead
+40790d GameApp::main
+407c10 OMColor::set
+407c50 ListIterator::constructAtHead
+407c80 ListIterator::toHead
+407d5d PlsDll::activate
+407da9 PlsDll::cache
+407e19 PlsDll::buildCachePath
+407eb0 GameResources::shutDown
+407f14 PlsDll::deactivate
+407f60 PlsDll::registerCommands
+40804d PlsDll::uncache
+408096 PlsDll::deactivateEntry
+4080c9 PlsDll::matchName
+4080e3 PlsDll::releaseEntry
+408127 PlsDll::uncacheEntry
+408157 PlsDll::cmdActivateDLL
+4081af PlsDll::cmdCacheDLL
+408250 PlsDll::cmdDeactivateAllDLLs
+408296 PlsDll::cmdDeactivateDLL
+408302 GameResources::startUp
+4084a2 GameResources::scanFolderForRsc
+4085db GameResources::addRscFile
+408642 GameResources::installLoaders
+4088fe GameResources::getCursor
+408a83 GameResources::matchId
+408a9a GameResources::cmdHotSpot
+408b60 GameResources::constructHotSpotEntry
+408be0 List::findFirst
+408c50 List::findFirstById
+408cf0 OMPoint::OMPoint
+408e90 List::search
+409c80 GameResources::setWorldCursor
+409e45 GameApp::installErrorHandlers
+409e71 GameApp::checkSystemRequirements
+40a320 GameApp::loadSuppressedWarnings
+40a37e GameApp::getIniPath
+40a38d GameApp::locateIniFile
+40a44e GameApp::getIniDrive
+40a484 GameApp::getCDDataPath
+40a51c GameApp::getWorkingFolder
+40a553 GameApp::showMessageById
+40a598 GameApp::onOutOfMemory
+40a5ac GameApp::readIniString
+40a61b GameApp::readWarningSetting
+40a6a6 GameApp::brightenPalette
+40a7de rgbToHsv
+40aa56 hsvToRgb
+40acb0 GameApp::warnById
+40acff GameApp::showWarningDialog
+40ad5b GameApp::warningDialogProc
+40ae2f GameApp::saveWarningSetting
+40aead GameApp::loadMessageText
+40af16 GameApp::findUserDataFolder
+40a43f GameApp::getUserDataFolder
+40b030 OMColor::setRed
+40b060 OMColor::setGreen
+40b090 OMColor::setBlue
+40b0d0 GameApp::enableDirectDraw
+40b0f0 GameApp::disableDirectDraw
+40b120 GameApp::installWindowCallbacks
+40b1bb GameApp::onCloseRequest
+40b1cc GameApp::onActivate
+40b1ea GameApp::onDeactivate
+40b212 randomExcept
+40b248 shuffleArray
+40b2c6 SceneCursor::setDefault
+40b2d8 SceneCursor::setById
+40b2fe SceneCursor::set
+40b341 SceneCursor::restore
+40b373 distanceSquared
+40b68b RAnimation::~RAnimation
+40b835 RAnimation::onFrameChanged
+40b87f RAnimation::checkEndFrame
+40b8b8 RAnimation::notifyDeletion
+40b901 RAnimation::addDeletionListener
+40b983 RAnimation::removeDeletionListener
+40ba1b RAnimation::setMouseUpCallback ?
+40ba7f RAnimation::initialize
+40bb54 RAnimation::setFrameCallback
+40bbdf RAnimation::toggleTracking
+40bc2f RAnimation::toggleTrackingIfUnderMouse
+40c88d RAnimation::reverseSequence
+40cb10 OMPoint::copyConstruct
+40d400 RAnimation::setCursorObject
+40d430 OMTrinketWorld::refreshHoverCursor
+40da50 OMTrinket::isBeingTracked
+40de70 OMAnimation::setFinishedCallback
+40ded0 OMAnimation::getCurrentFrameNumber
+40e36a RAOPath::pauseAll
+40e392 RAOPath::resumeAll
+40e3c0 RAOPath::pauseEntry
+40e3d4 RAOPath::resumeEntry
+40e3e8 RAOPath::removeFromActiveList
+40e5f4 RLine::step
+40e73c RLine::setDestination
+40e9eb RBounce::step
+40eca8 RBounce::resumeTiming
+40ecd4 RBounce::setSpeedFromVector
+40f303 RCurve::step
+40f912 RSimpleLine::~RSimpleLine
+410fa0 RAOPath::stampTime
+410fe0 RAOPath::setPosition
+411040 RAOPath::offsetPosition
+411359 RCharacter::cmdSetDefaults ?
+41191d RCharacter::addDeletionListener
+411999 RCharacter::removeDeletionListener
+411a7f RCharacter::createPartAnimation
+411bdb RCharacter::loadSpeechWave
+411ca3 RCharacter::clearFidgetGroup
+411cbf RCharacter::freeSpeechWave
+411d23 RCharacter::scheduleNextFidget
+411d44 RCharacter::addFidgetGroup
+411e0a RCharacter::addSoundFidget
+411f03 RCharacter::addNamedFidget
+411ffb RCharacter::addPartFidget
+41210a RCharacter::addSpeechFidget
+4121f5 RCharacter::startSpeechFidget
+4122d0 RCharacter::startFidget
+4125e2 RCharacter::stopFidget
+4126ca RCharacter::pauseFidget
+412768 RCharacter::freeFidget
+4127b2 RCharacter::stepFidgets
+412a97 RCharacter::stopFidgetGroup
+412b3a RCharacter::stopCurrentActivity
+412bb3 RCharacter::hideParts
+412c72 RCharacter::setPart
+412df7 RCharacter::loadLipSync
+4132ad RCharacter::loadLipSyncForPart
+4132dd RCharacter::playSpeech
+413429 RCharacter::numberTextToSpeechIds
+413697 RCharacter::sayNumber
+413885 RCharacter::showPartsAtSequence
+41390c RCharacter::finishSpeech
+413947 RCharacter::stopSpeech
+413ac6 RCharacter::playAnimation
+413d57 RCharacter::finishAnimation
+413d83 RCharacter::stopAnimation
+413e38 RCharacter::createFromScript
+413f94 RCharacter::freeze ?
+4140ff RCharacter::getBoundingRegion
+414ff0 FidgetEntry::FidgetEntry
+415560 FidgetEntry::clearId
+415580 FidgetEntry::copyId
+415b70 OMAnimation::clearFlags
+416440 RCharacter::hasLipSync ?
+416510 RCharacter::stopActiveFidgetGroup
+416550 randomDeadline
+41720b RLevelData::setScriptVariable
+417d00 DatasetFilter::skipFields
+417e31 DatasetFilter::countFields
+417f6c RDatasetBank::freeData
+4195e0 RDatasetBank::readLine
+4196a0 DatasetFilter::getEmptyText
+4196c0 DatasetFilter::returnZero
+419e3c REvent::onSpaceBar
+419e8a REvent::onMouseDown
+419ed3 REvent::onKey
+41a102 REvent::checkTimeOut
+41a98c RFractionMath::makeCommonDenominator
+41aae8 RFractionMath::reduce
+41b1ec RHotSpot::setCursorById
+41b211 RHotSpot::setOutline
+41b87d RLedger::registerCommands
+41b9ae RLedger::shutDown
+41b9cc RLedger::cmdMaxWalkMovie ?
+41ba69 RLedger::cmdLoadPLS ?
+41bb96 RLedger::cmdIsFromLapTrap
+41bbb0 RLedger::cmdLabCDataSet
+41bc0c RLedger::freeMapStates
+41bc3e RLedger::cmdMapState
+41bed3 RLedger::resolveMapLink
+41bf30 RLedger::resolveMapState
+41bfa5 RLedger::refreshMapState
+41bfe9 RLedger::rewardTokensInState
+41c12e RLedger::resetTokensInState
+41c20f RLedger::cmdActivityInfo
+41c4b8 RLedger::freeActivities
+41c4f4 RLedger::freeActivity
+41c544 RLedger::resetActivity
+41c78b RLedger::chooseRandomTokens
+41c88a RLedger::clearPlayerName
+41c8b0 RLedger::setPlayerName
+41c93b RLedger::freeAll ?
+41d8fe RLedger::setActivityAutoLevel
+41d942 RLedger::getActivityAutoLevel
+41f0d3 RLedger::cmdSetTokenInfo
+41f1a9 RLedger::freeTokenGroups
+41f20c RLedger::cmdPreSelectTokenRange
+41f2d7 RLedger::cmdNewTokenGroup
+41f376 RLedger::resetTokenGroup
+41f38f RLedger::parseIntegerColumns
+4209c0 ListIterator::reset
+420a40 RLedger::matchActivityId
+420a60 RLedger::matchMapLinkId
+420a80 RLedger::matchMapStateId
+420ac0 RLedger::linkLeadsTo
+420ae0 RLedger::linkLeadsElsewhere
+420b00 RLedger::matchTokenGroupId
+421fa8 RList::~RList
+42311b RMultiTrinket::attachCallbacks
+423491 RMultiTrinket::detachCallbacks
+423650 RMultiTrinket::onMouseDown
+4236a2 RMultiTrinket::onMouseUp
+4236ee RMultiTrinket::onDrag
+42384c RMultiTrinket::onDblClick
+4238c1 RMultiTrinket::onFlyOn
+42392b RMultiTrinket::checkOutOfBounds
+423a77 RMultiTrinket::addTrinket
+423af9 RMultiTrinket::addAnimation
+423c63 RMultiTrinket::addText
+423d2b RMultiTrinket::removeTrinket
+423dac RMultiTrinket::hideItem
+423ddd RMultiTrinket::setItemCallbackIfTouchy ?
+423e05 RMultiTrinket::releaseIfOther
+423e31 RMultiTrinket::showItem
+423e47 RMultiTrinket::pauseItem
+423ea0 RMultiTrinket::resumeItem
+423f0c RMultiTrinket::setItemCursor
+423f1f RMultiTrinket::offsetItemZ
+423f51 RMultiTrinket::setItemTracking
+423fe5 RMultiTrinket::getBoundingRegion
+4240a5 RMultiTrinket::moveBy
+424124 RMultiTrinket::setMovableAll
+42419b RMultiTrinket::setTouchyAll
+424217 RMultiTrinket::setCursorById
+4242a0 RMultiTrinket::setCursors
+424313 RMultiTrinket::advanceItemFrame
+4243b1 RMultiTrinket::pauseItemAnimation
+424406 RMultiTrinket::setItemDrawDirection
+425350 OMTrinket::clearPendingMove
+4257c4 RTimer::check
+425a2a RTimer::cycleColors
+4268a0 List::findFirstMatch
+427640 List::removeAtIterator
+4570f0 OMResource::isCached
+457160 OMResource::uncache
+455f80 OMResource::activateFile
+455fa0 OMResource::deactivateFile
+456050 OMResource::closeFile
+456090 OMResource::openFile
+456ea0 OMResource::cacheAll
+456fa0 OMResource::cacheToFile
+456010 OMResource::getSourceIndex
+457d40 OMResourceFile::addSearchPath
+45e520 ScriptEngine::registerCommand
+45e790 ScriptEngine::setResultString
+45e7b0 ScriptEngine::setResultInteger
+472170 ScriptToken::getTable
+472200 ScriptToken::findByName
+472270 ScriptToken::findOrCreate
+472800 ScriptToken::defineValue
+465b00 OMTrinketWorld::setTrackedTrinket
+47bf0a fopen
+47be9d fprintf
+47be20 fclose
+47c640 strcpy_
+47c650 strcat_
+47c3c4 sqrt_
+47ca2e deleteFile
+47ca63 srand_
+47ca92 CRT::getTickSeed ?
+47cb10 strstr_
+47cbe2 setNewHandler
+47cde0 strchr_
+47ce9c isCharType ?
+47cf27 abs_
+489158 stat_ ?
+489483 getcwd_
+4895b6 mkdir_
+44c5e0 OMTimer::getTicks
+44c210 OMRegion::getBounds
+44cf70 OMCursor::showCursor
+44cf90 OMCursor::hideCursor
+44abc0 OMCanvas::getPaletteColors
+44db70 OMMainWindow::defaultClose ?
+44dc60 OMMainWindow::setActivateCallback
+44dcb0 OMMainWindow::setCloseCallback
+44f720 WinMain_
+450e80 OMTTFont::isFontAvailable
+453080 OMWaveSound::pauseAll
+4534a0 OMWaveSound::resumeAll
+4525d0 OMWaveSound::setLoopCount
+452680 OMWaveSound::releaseDevice ?
+469a60 OMAnimation::getPalette ?
+468330 OMTrinketWorld::hideRange ?
+4683c0 OMTrinketWorld::showRange ?
+471670 RSmackerMovie::pause
+471860 RSmackerMovie::finish
+449fe0 pumpMessages ?
+454330 IdleTask::IdleTask ?
+457890 OMSoundQueue::add ?
+449ee0 ListBase::~ListBase
+449eb0 ListBase::ListBase
+449df0 List::insertSorted
+462700 ScriptEngine::argument ?
+402d50 OMRegion::copyConstruct
+4034c0 OMMainWindow::setIdleCallback ?
+403590 OMTrinketWorld::getBackCanvas
+403850 deleteCallbackMember
+403bb8 FontCache::matchFontByPointer
+405944 Game::cmdResumeMovie ?
+4061f6 Game::cmdSetFrameDelay ?
+406380 ScriptEngine::deletingDestructor
+407d0f PlsDll::staticDtor_49e758
+4082a9 PlsDll::cmdUncacheAllDLLs
+4082ef PlsDll::cmdUncacheDLL
+408c30 List::clearCallback
+40b429 RAnimation::staticInit_40b429
+40e010 RAOPath::staticDtor_activeList
+40e462 RAOPath::stepEntry
+40fae7 RSimpleLine::setDestination
+411230 RSimpleLine::stampTime
+411270 RSimpleLine::setPosition
+4112d0 RSimpleLine::offsetPosition
+411310 RCharacter::staticInit_411310
+4118d4 RCharacter::notifyDeletion
+412719 RCharacter::resumeFidget
+415ad0 ListIterator::previous
+4177cd RNestData::setScriptVariable
+41b15e RHotSpot::~RHotSpot
+41b7f5 RLedger::staticDtor_mapStates
+41b851 RLedger::staticDtor_tokenGroups
+41c961 RLedger::setFilename
+420aa0 RLedger::matchLinkDirection
+422da3 RMultiTrinket::addDeletionListener
+422e1f RMultiTrinket::removeDeletionListener
+4238f6 RMultiTrinket::onFlyOff
+425830 RTimer::setCallback
+425f80 RAction::freeActionClasses
+425fda RAction::createByClassName
+42612a RAction::matchClassName
+426168 RAction::addActionClass
+426494 ActionGroup::removeAction
+4264f0 ActionGroup::addActionNotOwned
+426511 ActionGroup::addAction
+4265ad ActionGroup::releaseEntry
+426604 ActionGroup::releaseAll
+426b10 MethodCallback::invokeWith_426b10
+426e10 List::searchWith
+427e6f AnimAction::registerActionClass
+427fc5 AnimAction::onAnimationFinished
+427fe3 AnimAction::createFromScript
+428679 PlayAnimAction::onAnimationFinished
+4286a4 PlayAnimAction::createFromScript
+428bf0 ActionClass::ActionClass
+428e76 CharacterAnimAction::createFromScript
+429078 CharacterAnimAction::onFinished
+429226 CharacterSpeechAction::createFromScript
+429558 CharacterSayNumberAction::createFromScript
+429cc7 DelayAction::createFromScript
+429f6a DelayAction::checkElapsed
+42a078 RandomDelayAction::createFromScript
+42a8cb MoveXAction::createFromScript
+42aafc MoveXAction::step
+42abb2 MoveXAction::onTargetDeleted
+42b30b MoveXYAction::createFromScript
+42b5ab MoveXYAction::step
+42bda1 MovieAction::createFromScript
+42c3c5 RCompositeAction::onChildFinished
+42c424 RCompositeAction::stopChild
+42c450 RCompositeAction::hasUnfinishedChildren
+42c954 RQueue::onActionDeleted
+42c996 RQueue::onActionFinished
+42ca5f RQueue::stopRemaining
+42cb58 RQueue::hasCurrentAction
+42d1be RRandomAction::onActionFinished
+42d1db RRandomAction::onActionDeleted
+42d255 RRandomAction::hasCurrentAction
+42d730 ListIterator::skipForward
+42d863 SoundAction::createFromScript
+42dfe1 VerbAction::addArgument
+42e047 VerbAction::createFromScript
+42e170 VerbAction::callVerb
+42e483 PropertyAction::createFromScript
+42e5d0 PropertyAction::assignProperty
+42eae0 OMPoint::copy_42eae0
+42f117 HideCharacterAction::createFromScript
+42f50b PauseQueueAction::createFromScript
+42fb90 HideCharacterAction::hideCharacter
+42fc30 DatVariable::DatVariable
+42fc46 DatVariable::constructNamed
+42fc79 DatVariable::constructWithText
+42fcab DatVariable::constructWithInteger
+42fcdb DatVariable::constructWithInteger_42fcdb
+42fd0b DatVariable::constructWithFloat
+42fd4a DatVariable::reset
+42fd79 DatVariable::zeroBuffers
+42fdcd DatVariable::setName
+42fe33 DatVariable::setText
+42fee7 DatVariable::setInteger
+42ff4b DatVariable::setFloat
+42ffa3 DatVariable::setNameAndText
+42ffdd DatVariable::readFromFile
+4300cb DatVariable::setCharacter
+43088e RDatFile::findVariableOrFreeSlot
+43096b RDatFile::setHexVarFromArgument
+43098f RDatFile::setVarFromArgument
+4309b3 RDatFile::storeVariable
+430ac8 RDatFile::setNewVarFromArgument
+430aea RDatFile::storeNewVariable
+430bbf RDatFile::deleteVariable
+430c6a RDatFile::readVariable
+430d68 RDatFile::readVariableTime
+430e23 RDatFile::readDeltaTime
+43103b RDatFile::getSubVariable
+4310ef RDatFile::readSubVariable
+43116f RDatFile::setSubVariable
+431256 RDatFile::incrementSubVariable
+431333 RDatFile::decrementSubVariable
+431466 RDatFile::createArray
+4355d0 RSelList::createCursorAnimation ?
+435700 SelListEntry::deletingDestructor
+435730 OMColor::setBlackWithIndex_435730
+435780 OMRect::offset
+4357b0 OMRect::isEmpty
+4357d0 OMRect::notEquals
+4357f0 OMCanvas::setFont
+435820 OMCanvas::setTextColor
+4359e0 SelListEntry::clear
+435a10 SelListEntry::assign
+43608a WorldPort::staticDtor_49ff40
+4365f0 WorldPort::renameCurrentPlayer
+436615 WorldPort::addPlayer
+436692 WorldPort::removePlayer
+4367af WorldPort::selectPlayer
+4368c0 List::getLast
+436910 OMPoint::copy_436910
+436ab0 WorldPort::removeFromList
+436e70 ListIterator::findFromHead
+437160 WorldPort::forward
+4371d0 ListIterator::skipBackward
+437349 ParagraphBlock::ParagraphBlock
+4378e5 ParagraphBlock::splitFrom ?
+437af6 ParagraphBlock::~ParagraphBlock
+437bcc ParagraphBlock::isCorrect
+437c0a ParagraphBlock::layOut
+437d76 ParagraphBlock::setCorrectText
+437dd1 ParagraphBlock::setMovable
+437e1a ParagraphBlock::setZ
+437e97 ParagraphBlock::setText
+437ff8 ParagraphBlock::rebuildBackground
+438b63 Paragraph::createSlotAnimation
+438cc5 Paragraph::checkCompleted
+438ddf Paragraph::createDistractors
+439559 Paragraph::pickUpBlock
+4396cd Paragraph::dropBlock
+439b28 Paragraph::readNextCorrectWord
+439c09 Paragraph::buildSentence
+43a02c Paragraph::clearCallbacks
+43a04d Paragraph::applyPriority
+43a0e4 Paragraph::measureWord
+43a3a0 List::destroyCallbacks
+43a690 List::clearAndDelete
+43a740 List::contains
+43b0f0 ParagraphBlock::isBlank
+43b120 ParagraphBlock::getBounds
+43b160 ParagraphBlock::getMiddlePieceCount
+43b270 ParagraphBlock::setX
+43b290 ParagraphBlock::setPosition
+43b320 ParagraphBlock::returnToOrigin
+43be09 Locket::checkCorrect
+43be8b Locket::createTextLines
+43c5bb Locket::centerCurrentLine
+43c6c2 Locket::scrollToPrevious
+43c95d Locket::scrollToNext
+43cc07 Locket::applyPriority
+43cc62 Locket::stepScrollDown
+43cedf Locket::stepScrollUp
+43d2f0 Locket::setButtonEnabled
+43d330 RAnimation::setMouseDownCallback
+43d827 RTextID::loadTextById
+43da20 RTextID::~RTextID
+43df36 Bridge::createSlotAnimations
+43e0de Bridge::addDistractors
+43e31c Bridge::addDates
+43e570 Bridge::checkPlanks
+43e75b Bridge::isPlankCorrect
+43e80b Bridge::layOutDates
+43ea90 Bridge::layOutPlanks
+43edb2 Bridge::measureLayout
+43ef4c Bridge::parseLocations
+43f0a6 Bridge::onPlankSelected
+43f274 Bridge::onPlankDropped
+43f460 Bridge::returnPlank
+43f671 Bridge::movePlankTo
+43f834 Bridge::applyPriority
+43fa00 OMPoint::add
+43fa30 List::List_43fa30
+43fa70 List::clearAndDelete_43fa70
+440f00 TextHolder::TextHolder
+4413e2 RFraction::~RFraction
+44144f RFraction::centerAt
+4414b6 RFraction::changeNumerator
+441564 RFraction::changeDenominator
+441612 RFraction::changeWholePart
+4416c0 RFraction::keepOnScreen
+441e10 RFraction::computeSize
+4422eb RChemical::~RChemical
+442606 RChemical::parseFormula
+442993 RChemical::changeFormula
+442a75 RChemical::computeSize
+443225 REquText::~REquText
+4439e0 OMCanvas::setLineWidth
+443a10 OMCanvas::getBackColor
+443a40 OMCanvas::getTextColor
+4441c0 ChemicalPart::ChemicalPart
+444535 EPALine::~EPALine
+444681 EPALine::activate
+4446fd EPALine::followMouse
+4450bd EPAMatch::createEntries
+4453fe EPAMatch::readNextWord
+445486 EPAMatch::setLeftEntries
+445896 EPAMatch::setRightEntries
+445c90 EPAMatch::setAnswers
+445d7c EPAMatch::onEntryMouseDown
+445e44 EPAMatch::onMouseUp
+4460eb EPAMatch::connectEntries
+4463c7 EPAMatch::placeLineEnd
+4464bf EPAMatch::deleteLine
+4468a7 EPAMatch::setGrabCursorById
+446b80 OMRect::containsPoint
+446930 MatchEntry::deletingDestructor
+446960 MatchLine::deletingDestructor
+446cb0 List::contains_446cb0
+447850 MatchEntry::MatchEntry
+447890 MatchEntry::~MatchEntry
+447960 MatchLine::~MatchLine
+40de00 OMRect::OMRect ?
+42604a RAction::setFinishedCallback
+426259 RAction::setDeletedCallback
+4267d0 List::deletingDestructor
+4628e0 WorldPort::staticObject_dtor
+463080 ScriptObject::attachToWorld ?
+463120 ScriptObject::setPropertyByName
+4719d0 RSmackerMovie::resume
+476d80 RText::~RText
+477390 RText::setMouseCallback ?
+477540 RText::changeText
+46bda0 OMTrinket::getZ_46bda0
+44c590 OMRect::getScreenRect
+44c670 OMPoint::getMousePosition_44c670
+425510 IdleTask::setCallback ?
+425690 Paragraph::unused ?
+47d03b fread_
+47d4e6 localtime_
+47d646 difftime_
+47cf5f time_47cf5f
+406280 unusedPlaceholder ?
+448400 OMChildWindow::setActive
+4485b0 OMChildWindow::getMousePosition
+448620 OMChildWindow::getRectInMainWindow
+448690 OMChildWindow::findTopChildWindow
+448700 OMChildWindow::changeWindowLayer ?
+448a40 OMChildWindow::makeActive
+448b20 OMChildWindow::setCallback_30
+448b50 OMChildWindow::requestClose ?
+448cd0 OMChildWindow::onActivate
+448d40 OMChildWindow::onDeactivate
+448d90 OMChildWindow::releaseMouseCapture
+448db0 OMChildWindow::captureMouse
+448dd0 OMChildWindow::findWindowInFront ?
+448e20 OMChildWindow::reorderWindows
+449c10 OMChildWindow::routeMouseMessage
+449d30 List::clearItems_449d30
+449d90 ListIterator::assign_449d90
+449db0 ListIterator::copyConstruct
+449e60 ListIterator::insertAfterCurrent ?
+449fc0 REvent::isControlKeyDown
+44a090 OMEvent::getCurrent
+44a0b0 OMEvent::setCurrent
+44a6a0 OMCanvas::drawDib
+44a7e0 OMCanvas::drawText
+44a910 OMCanvas::fillRegion
+44a9d0 OMCanvas::fillRect
+44ab10 OMCanvas::drawLine
+44ac30 OMCanvas::getPaletteColor
+44acb0 OMCanvas::resetPalette ?
+44ae20 OMCanvas::getPixelMasks
+44ae90 OMCanvas::setTransparentColor
+44aef0 OMCanvas::matchColor
+44b3a0 OMCanvas::blitTransparent
+44b6d0 OMCanvas::blit
+44b850 OMCanvas::clipBlitRects
+44b910 OMCanvas::offsetRectsToScreen
+44ba40 OMCanvas::toColorRef
+44baf0 OMCanvas::fillDefaultPalette
+44c100 OMRegion::createFromPolygon
+44c180 OMRegion::reset
+44c250 OMRegion::getBox
+44c320 OMRegion::difference
+44c450 OMRegion::subtract
+44c490 OMRegion::intersectWith
+44c540 OMApp::showMessageBox
+44c620 OMApp::getColorDepth
+44c900 OMRect::inset
+44c960 OMRect::touchesRegion
+44ca20 OMRect::containsRect
+44ca70 OMRect::isInsideRegion ?
+44cb90 OMRect::unionWith
+44cc00 OMRect::intersectWith
+44cc50 OMCursor::staticInit_defaultCursor
+44cc80 OMCursor::staticDtor_defaultCursor
+44ce70 OMCursor::setCurrent
+44cec0 OMCursor::getCurrentCustomCursor
+44cee0 OMCursor::makeCurrent
+44d700 OMMainWindow::clearFlag_a0
+44d720 OMMainWindow::checkDirectDrawSupport
+44d8d0 OMMainWindow::run
+44da80 OMMainWindow::resetMenuBar
+44db00 OMMainWindow::setMenuBar
+44db50 OMMainWindow::setFlag_a0
+44db91 OMMainWindow::onDestroy_tail
+44de50 OMMainWindow::onActivate
+44df80 OMMainWindow::onDeactivate
+44dfe0 OMMainWindow::enterForeground ?
+44e010 OMMainWindow::leaveForeground ?
+44e040 OMMainWindow::directDrawStub ?
+44e050 OMMainWindow::runIfStopped ?
+44e060 OMMainWindow::compareSortKey
+44e230 OMMainWindow::updateSystemMenu
+44f440 OMMainWindow::dispatchInputEvent
+44f810 OMMainWindow::isAlreadyRunning ?
+44fc90 OMCanvas::lockPixels
+44fdb0 OMCanvas::unlockPixels
+450130 OMMemCanvas::createSurface
+450700 OMNFNTFont::load
+4510e0 OMTTFont::enumFontProc
+4514c0 OMIStreamFile::closeCachedFile
+4516b0 OMIStreamFile::openCachedFile
+451920 OMPrint::staticInit_printRect
+451990 OMPrint::setOptions
+4519e0 OMPrint::printCanvas
+451b80 OMPrint::checkRasterCaps
+451ba0 OMPrint::printBitmap
+4522d0 OMPrint::fitToPage
+452350 OMPrint::getPageMargins
+452630 OMWaveSound::pauseAll
+4526e0 OMWaveSound::staticInit_bufferCount
+4528c0 OMWaveSound::staticDtor_4a02b9
+452e20 OMWaveSound::closeDevice
+453910 OMWaveSound::addToQueue
+453fd0 OMWaveSound::removeFromQueue
+454270 OMWaveSound::loadNextBuffer
+4545f0 SoundBuffer::SoundBuffer
+454640 SoundBuffer::~SoundBuffer
+454830 OMWaveSound::pauseDevice
+4549a0 OMWaveSound::rewindToStart
+454a30 OMWaveSound::mixBuffer
+455100 OMWaveSound::finishBuffer
+455530 OMWaveSound::readAhead
+4556f0 OMWaveSound::remixQueuedBuffers
+455950 OMWaveSound::resetDevice
+455a10 OMWaveSound::freeBuffers
+455ab0 OMWaveSound::clampSamples
+455af0 OMWaveSound::copySamplesWithVolume
+455b20 OMWaveSound::mixSamples
+455b50 OMWaveSound::mixSamplesWithVolume
+455b90 OMWaveSound::mixSamplesClamped
+455bd0 OMWaveSound::mixSamplesClampedWithVolume
+455c20 List::insertInOrder
+455cf0 List::clearOptionalDelete
+455d50 ListIterator::ListIterator_455d50
+456110 OMResource::fileHasResource
+456220 OMResource::findFile
+456270 OMResource::findTypeEntry
+4562f0 OMResource::sortRanges
+456670 OMResource::indexSource
+456720 OMResource::buildIdRanges
+456ce0 ListIterator::next_456ce0
+457120 OMSoundQueue::clearHold ?
+457140 OMSoundQueue::setHold ?
+4571c0 CacheJob::CacheJob_toMemory
+457410 CacheJob::CacheJob_toFile
+457750 CacheJob::~CacheJob
+457ac0 CacheJob::runToCompletion
+457b70 CacheJob::stepNextJob
+457be0 CacheJob::removeFromQueue
+457fb0 OMResourceFile::resolvePath
+458240 OMResourceFile::SearchPath_SearchPath
+458410 OMResourceFile::SearchPath_destructor
+458450 OMResourceFile::listDirectory ?
+458af0 OMIStreamDLL16::closeCachedFile
+458eb0 OMIStreamDLL16::findAndLoad ?
+458f80 OMIStreamDLL16::openCachedFile
+459120 OMIStreamDLL16::findCachedEntry
+459180 OMIStreamDLL16::readTypeList
+459430 OMIStreamDLL16::collectTypeNames
+459760 OMIStreamDLL16::collectNamesFromNameTable ?
+459ba0 OMIStreamDLL16::findResource
+459cf0 OMIStreamDLL16::findTypeTable
+459d80 OMIStreamDLL16::findInNameTable ?
+459f20 OMIStreamDLL16::readHeaders
+45a0b0 OMIStreamDLL16::mapResourceId ?
+45a3f0 OMWndCanvas::createBackBuffer
+45a670 OMWndCanvas::releaseBackBuffer
+45a820 OMWndCanvas::flip
+45acf0 OMWndCanvas::enumAttachedSurfaceProc
+45ad40 ListIterator::insertAfter_45ad40 ?
+45ad90 OMMenu::routeAccelerator ?
+45adb0 OMMenu::findAccelerator ?
+45aed0 OMDib::~OMDib
+45af00 OMDib::readBitmap
+45b0d0 OMDib::createMonochrome
+45b3f0 OMResModule::OMResModule
+45b6a0 OMResModule::~OMResModule
+45b7d0 OMResHandle::OMResHandle
+45b8d0 OMResHandle::~OMResHandle
+45b970 OMResHandle::findModule
+45ba20 OMResHandle::lock
+45ba60 OMResHandle::unlock
+45ba80 OMResModule::resourceTypeFromName
+45baf0 OMResModule::resourceNameFromType
+45bc40 OMMenuBar::OMMenuBar
+45be20 OMMenuBar::~OMMenuBar
+45bf20 OMMenu::deletingDestructor
+45bf40 OMMenuBar::removeMenuAt
+45c010 OMMenuBar::updateAll
+45c040 OMMenuBar::handleCommand
+45c080 OMMenuBar::rebuild
+45c0c0 OMMenuBar::findMenu
+45c700 OMIStream::allocateBuffer
+45c800 CacheJob::startThread
+45c870 CacheJob::stopThread
+45c8e0 CacheJob::waitUntilIdle
+45c900 CacheJob::stepFileCopy
+45c9f0 CacheJob::stepMemoryRead
+45cb00 CacheJob::setChunkSize
+45cbf0 CacheJob::readThreadProc
+45ce70 CacheJob::copyThreadProc
+45d020 CacheJob::getSectorSize
+45d080 CacheJob::openRawFile
+45d160 CacheJob::closeRawFile
+45d180 CacheJob::readRawFile
+45d1e0 CacheJob::getRawFileSize
+45d230 OMMenu::~OMMenu
+45d350 OMMenu::setItemState_45d350 ?
+45d3a0 OMMenu::setItemState_45d3a0 ?
+45d400 OMMenu::getItemState_45d400 ?
+45d460 OMMenu::getItemState_45d460 ?
+45d4c0 OMMenu::updateAll
+45d4f0 OMMenu::handleCommand
+45d580 OMMenu::rebuildItems
+45d690 OMMenuItem::~OMMenuItem
+45d6d0 ScriptEngine::popIncludeName ?
+45d7b0 ScriptEngine::loadQueuedScript
+45d890 ScheduledCall::ScheduledCall
+45d9c0 ScriptEngine::findObjectToken
+45da10 ScriptEngine::cancelScheduledCall
+45db80 ScheduledCall::attachToCallback ?
+45dc00 ScriptEngine::staticInit_45dc00
+45dc10 ScriptEngine::staticInit_tables
+45dc40 ScriptEngine::allocateParserTables
+45deb0 ScheduledCall::~ScheduledCall
+45e290 ScriptEngine::executeUntilReturn
+45e3a0 ScriptEngine::CommandList_CommandList
+45e3f0 ScriptEngine::CommandList_destructor
+45e4b0 ScriptEngine::findCommand
+45e7e0 ScriptEngine::staticInit_45e7e0
+45e7f0 ScriptEngine::onIdle
+45ebe0 ScriptEngine::clearRunState
+45ecd0 ScriptEngine::~ScriptEngine
+45ee00 ScheduledCall::deletingDestructor
+45eeb0 ScriptEngine::freeCode
+45eef0 ScriptEngine::reset
+45ef40 ScriptEngine::loadScript
+45f050 ScriptEngine::readCompiledFile
+45f2e0 ScriptEngine::readCompiledStream
+45f4b0 ScriptEngine::loadScriptStream
+45f850 ScriptEngine::loadAndCompile
+45f880 ScriptEngine::compile
+45fa90 ScriptEngine::chooseScriptFile
+45fbb0 ScriptEngine::saveCallState
+45fc10 ScriptEngine::restoreCallState
+45fc50 ScriptEngine::callBuiltIn
+460160 ScriptEngine::readToken
+4601f0 ScriptEngine::skipWhitespace
+4615c0 ScriptEngine::emitInstruction
+461600 ScriptEngine::emitBlockEnd
+461760 ScriptEngine::compileArguments
+4617a0 ScriptEngine::compileOperand
+461810 ScriptEngine::compileArgument
+461eb0 ExpressionPart::appendPostfix ?
+462000 ScriptEngine::splitExpression ?
+462320 List::~List_462320
+4623e0 List::insertFirst
+462650 ScriptEngine::clearArguments
+4626b0 ScriptEngine::addArgument
+462a60 DebugConsole::writeLine
+462e70 ScriptObject::setClassCloneSource
+462ec0 ScriptObject::selectClass
+462f70 ScriptObject::selectClassByName
+462f80 ScriptObject::invokeFactory
+462f90 ScriptObject::createByClassName
+463080 ScriptObject::findMember_463080 ?
+4631d0 ScriptObject::setSignalHandler
+4632b0 ScriptObject::callVerb
+4636d0 CallbackHolder::fireOnce
+463d90 ListIterator::insertAfter ?
+4640a0 OMTrinketWorld::staticInit_sortOrder
+4640b0 OMTrinketWorld::compareDescending_10
+4640e0 OMTrinketWorld::staticDtor_collisions
+4640f0 OMTrinketWorld::findCollision
+4641b0 OMTrinketWorld::clearCollisions
+464580 OMTrinketWorld::staticDtor_dirtyRegions
+464ab0 OMTrinketWorld::compareZ
+464d70 OMTrinketWorld::fireCollisionCallback
+464da0 OMTrinketWorld::checkCollisions
+464f70 OMTrinketWorld::distanceSquared
+4653b0 OMTrinketWorld::setPalette
+4654b0 OMTrinketWorld::isSamePalette
+465820 OMTrinketWorld::setMouseTarget
+465840 OMTrinketWorld::releaseMouseTarget
+4662b0 OMTrinketWorld::addPausedTime ?
+466970 OMTrinketWorld::updateCollisions
+4676e0 OMTrinketWorld::removeCollisionsOf
+4677a0 OMTrinket::setZBand
+468030 OMTrinket::roundToInteger
+468470 OMTrinket::formatCoordinate_468470
+4685c0 OMTrinket::readPointArguments
+4687d0 SharedPalette::SharedPalette_fromData
+468840 SharedPalette::SharedPalette
+4688a0 SharedPalette::find
+4688f0 SharedPalette::getFirst
+468900 SharedPalette::moveToFront ?
+468a80 SharedPalette::release
+468c10 OMAnimation::writePixel16
+468fa0 OMAnimation::formatFrameInfo
+469450 OMAnimation::construct
+469910 OMAnimation::drawPackedPicture
+469980 OMAnimation::drawPictureFromStream
+4699c0 OMAnimation::drawPictureFromResource
+469a10 OMAnimation::readPalette
+46a460 OMAnimation::createFrameCanvas
+46a9b0 OMAnimation::fireFrameCallback_46a9b0 ?
+46aa10 OMAnimation::fireSequenceCallback_46aa10 ?
+46aad0 OMAnimation::getFrameDelay
+46b1f1 OMAnimation::invalidateAfterStep ?
+46b3e0 OMAnimation::invalidateIfOverlapping
+46b8b0 OMAnimation::getFrameEntry
+46bbe0 OMAnimation::advanceFrame
+46c0d0 OMAnimation::fillPixelsByIndex
+46c100 OMAnimation::fillPixelsByColor
+46c180 OMAnimation::copyPixelsByIndex
+46c1c0 OMAnimation::beginPixelWrite
+46c240 OMAnimation::choosePixelWriter
+46c300 OMAnimation::writePixel24
+46c320 OMAnimation::writePixel32
+46c330 OMAnimation::copyPixels8
+46c3d0 OMAnimation::shadePixels8
+46c400 OMAnimation::fillPixels8
+46e250 OMAnimation::replaceColorsInFrame
+46e370 OMAnimation::replaceColor
+46e400 OMAnimation::replaceColors
+46e520 OMAnimation::setFrameRange ?
+46e6a0 OMAnimation::countFrames
+46e6d0 OMAnimation::swapPackedHeader
+46e740 OMAnimation::parseHeader
+46e930 OMAnimation::finishSequence
+46ed00 OMAnimation::getFrameWidth
+46ef50 OMAnimation::setSoundEnabled
+46f150 OMAnimation::packCanvas
+46f3b0 OMAnimation::packRow
+46f4a0 OMAnimation::buildShadeTables ?
+46f7b0 OMAnimation::freeShadeTables ?
+46f870 OMAnimation::rgbToHsv
+46f9e0 OMAnimation::hsvToRgb
+46fc40 ListIterator::previous_46fc40
+46fc50 List::append
+46fd30 SavedBackground::SavedBackground
+46fe30 SavedBackground::restoreTo
+470150 RSmackerMovie::compareFrames
+470170 RSmackerMovie::addSignalFrame
+470330 RSmackerMovie::removeSignalFrame
+470450 RSmackerMovie::addSignalsForAllFrames
+470480 RSmackerMovie::clearSignals
+4704e0 RSmackerMovie::readSignalArguments
+470590 RSmackerMovie::staticInit_palette
+470810 RSmackerMovie::close
+470840 RSmackerMovie::~RSmackerMovie
+470a10 RSmackerMovie::getSummaryValue
+470ba0 RSmackerMovie::restorePalette
+470bc0 RSmackerMovie::readPalette
+471300 RSmackerMovie::formatSummary
+471500 RSmackerMovie::play
+471c90 RSmackerMovie::redraw
+471d40 RSmackerMovie::stepFrame
+472070 RSmackerMovie::Callback_Callback
+472110 ScriptToken::staticInit_472110
+472120 ScriptToken::staticInit_table
+472150 ScriptToken::staticDtor_table
+472180 ScriptToken::findOrCreateMember ?
+4722d0 ScriptToken::findByObject
+472320 ScriptToken::clearObjectReferences
+472450 ScriptToken::clearTable
+4724b0 ScriptToken::describeAt ?
+4725d0 ScriptToken::clearAllObjects
+472690 ScriptToken::internIsNew
+4726d0 ScriptToken::findOrAdd
+472950 ScriptToken::append
+472980 ScriptToken::findEqual
+472a80 ScriptToken::growTable
+4731d0 RPButton::startBlinkOrRepeat ?
+4733d0 RPButton::stopTimers ?
+473500 RPButton::cancelPress ?
+473840 RPButton::~RPButton
+473c00 DialogTrinket::doAddPButton
+473d20 DialogTrinket::doAddTrinket
+473de0 DialogTrinket::addButton
+473eb0 DialogTrinket::addPictureButton
+474090 DialogTrinket::addText
+474110 DialogTrinket::addBitmap
+4741f0 DialogTrinket::draw
+4745d0 DialogTrinket::initialize
+4746e0 DialogTrinket::runModal
+474810 DialogTrinket::clearStyleFlags ?
+474820 DialogTrinket::createIfNone
+474ae0 DialogTrinket::handleKey
+474c10 DialogTrinket::~DialogTrinket
+474e60 DialogTrinket::releaseScriptObject
+474e80 DialogTrinket::onButtonClicked
+474f40 DialogTrinket::enumControlProc
+4752c0 DialogTrinket::pauseOtherWindows
+475350 DialogTrinket::loadTemplate
+475500 DialogTrinket::measureDialogFont
+475600 DialogTrinket::insertControl
+4756d0 DialogTrinket::removeControl
+475780 ControlList::~ControlList
+475860 ControlList::deletingDestructor
+475880 DialogTrinket::attachTrinket
+475cd0 RVText::createCanvas
+475f60 RVText::~RVText
+475fc0 RVText::releaseFont
+476030 DragCursorTrinketBase::setVisible
+476140 DragCursorTrinketBase::~DragCursorTrinketBase
+4761e0 DragCursorTrinketBase::setHotSpot
+476230 DragCursorTrinketBase::hideCursor
+476240 DragCursorTrinketBase::moveToCursor
+476290 DragCursorTrinketBase::isInBounds
+4762d0 DragCursorTrinketBase::followMouse
+476390 DragCursorTrinketBase::moveToMouse
+4763d0 DragCursorTrinketBase::hideAndRedraw
+476410 DragCursorTrinketBase::deactivate
+476450 DragCursorTrinketBase::activate
+476510 MethodCallback::invoke_476510
+476540 MethodCallback::invokeWith_476540
+476570 MethodCallback::clone_476570
+476770 DragCursorTrinket::initialize
+476890 DragCursorTrinket::~DragCursorTrinket
+476a20 DragCursorTrinket::setInnerField_34
+476a30 DragCursorTrinket::getInnerField_34
+476eb0 RText::drawTo
+477410 RText::setColorIndex
+477430 RText::setCentered
+477450 RText::setFontByIndex
+477480 RText::setFontByName
+477e00 RText::formatText
+477ea0 RText::formatExtraText ?
+4782d0 RText::updateSize
+4783c0 RText::findCharacter
+478400 RText::skipCharacter
+478420 RText::releaseFont
+478540 ByteOrder::swap16Array
+478560 ByteOrder::swap32Array
+478590 ByteOrder::swap16
+4785a0 ByteOrder::readField
+478630 ScriptValue::ScriptValue
+478670 ScriptValue::ScriptValue_withText
+4786c0 ScriptValue::readFromFile
+478b10 ScriptValue::readFromStream
+478d40 ScriptValue::initName
+478df0 ScriptValue::normalizeNumber
+478e50 ScriptValue::parseArrayName
+4790e0 ScriptValue::assignText
+479160 ScriptValue::assignFrom
+479260 ScriptValue::setObject
+4792e0 ScriptValue::setNumber
+479350 ScriptValue::getObject
+479380 ScriptValue::isDefined
+479540 ScriptValue::evaluateToText
+479770 ScriptValue::resolveArrayElement
+4797b0 ScriptValue::buildArrayElementName
+479840 ScriptValue::resolveIndex
+479b60 ScriptValue::getText
+479bf0 ScriptValue::getNumber
+479e10 ScriptValue::applyOperator
+47a560 ScriptValue::evaluatePostfix
+47a720 ScriptValue::~ScriptValue
+47a7a0 ScriptValue::getTextResolved
+47a800 ScriptValue::resolveString
+47a850 ScriptValue::releaseObject
+47a940 OMButton::onIdle
+47aa60 OMButton::setLabel
+47ab40 OMButton::draw
+47b490 OMButton::~OMButton
+47b590 RTStaticText::setText
+47b7a0 RTStaticText::draw
+47b940 RTStaticText::~RTStaticText
+47bc30 RTBitmap::draw
+47bd60 RTBitmap::~RTBitmap
+47bdd0 RTBitmap::offsetWithChildren
+4064b0 Game::setStringObject_8 ?
+40b442 RAnimation::staticInit_40b442
+40b8ef RAnimation::matchListener
+415010 RCharacter::FidgetGroup_deletingDestructor
+41b799 RLedger::staticDtor_49fcb0
+422d5a RMultiTrinket::notifyDeleted
+427e60 AnimAction::staticInit
+42937c CharacterSpeechAction::onFinished
+4299c0 MethodCallback::invokeWith_4299c0
+42a348 RandomDelayAction::checkElapsed
+42add9 MoveYAction::createFromScript
+42b00a MoveYAction::step
+42b0c0 MoveYAction::onTargetDeleted
+42bd83 MovieAction::onFinished
+42f340 ShowCharacterAction::createFromScript
+42f6e8 ResumeQueueAction::createFromScript
+42fbf0 ShowCharacterAction::showCharacter
+42ff19 DatVariable::setInteger_42ff19
+430049 DatVariable::writeToFile
+430c22 RDatFile::getHexVarFromArgument ?
+430c46 RDatFile::getVarFromArgument ?
+430d46 RDatFile::getVarTimeFromArgument ?
+43b230 Paragraph::releaseTrinket
+442394 RChemical::centerAt
+4468cc EPAMatch::setSpotCursorById
+446c80 EPAMatch::removeFromList
+447250 ListIterator::find
+427eb8 PlayAnimAction::registerActionClass
+428c4f CharacterAnimAction::registerActionClass
+428c98 CharacterSpeechAction::registerActionClass
+428ce1 CharacterSayNumberAction::registerActionClass
+429baf DelayAction::registerActionClass
+429bf8 RandomDelayAction::registerActionClass
+42a6ef MoveXAction::registerActionClass
+42a738 MoveYAction::registerActionClass
+42a781 MoveXYAction::registerActionClass
+42bc8f MovieAction::registerActionClass
+42d77f SoundAction::registerActionClass
+42dd7f VerbAction::registerActionClass
+42ddc8 PropertyAction::registerActionClass
+42ef0f HideCharacterAction::registerActionClass
+42ef58 ShowCharacterAction::registerActionClass
+42efa1 PauseQueueAction::registerActionClass
+42efea ResumeQueueAction::registerActionClass
+47bed9 CRT::_fsopen
+47bf1d CRT::atol
+47bfcc CRT::_JumpToContinuation
+47c000 CRT::_CallMemberFunction0
+47c00e CRT::_UnwindNestedFrames
+47c05d CRT::__CxxFrameHandler
+47c093 CRT::_CallCatchBlock2
+47c0e7 CRT::CatchGuardHandler
+47c10c CRT::CallSEHTranslator
+47c1c2 CRT::TranslatorGuardHandler
+47c237 CRT::GetRangeOfTrysToCheck
+47c2d4 CRT::_unwind_handler
+47c38a CRT::_NLG_Notify
+47c46a CRT::_fpmath
+47c482 CRT::_cfltcvt_init
+47c4e3 CRT::_onexit
+47c7ab CRT::vectorDestructorIterator
+47c813 CRT::vectorDestructorIterator_finally
+47c82b CRT::__ArrayUnwind
+47cad5 CRT::_inittime
+47cc06 CRT::_callnewh
+47cc21 CRT::_getdiskfree
+47cd20 CRT::_CIsin
+47cd34 CRT::sin
+47cd3d CRT::sin_default
+47cec4 CRT::sscanf
+47cf32 CRT::fscanf
+47d06a CRT::_fread_lk
+47d152 CRT::fwrite
+47d181 CRT::_fwrite_lk
+47d28b CRT::_cinit
+47d2b8 CRT::exit
+47d2da CRT::doexit
+47d37f CRT::_lockexit
+47d391 CRT::_initterm
+47d3ab CRT::toupper
+47d41a CRT::_toupper_lk
+47d657 CRT::asctime
+47d721 CRT::store_dt
+47d788 CRT::tolower
+47d7f7 CRT::_tolower_lk
+47d9ef CRT::fast_error_exit
+47da13 CRT::strtok
+47dab7 CRT::_beginthread
+47db2e CRT::_threadstart
+47dbc1 CRT::_endthread
+47dc00 CRT::fseek
+47dc2c CRT::_fseek_lk
+47dcb9 CRT::ftell
+47dcdb CRT::_ftell_lk
+47de3c CRT::ceil
+47df0b CRT::floor
+47e018 CRT::_heap_alloc
+47e1e6 CRT::atof
+47e435 CRT::testIntegerST0 ?
+47e460 CRT::strpbrk
+47e49a CRT::__initstdio
+47e556 CRT::_lock_file
+47e585 CRT::_lock_file2
+47e657 CRT::_close_lk
+47e705 CRT::_fflush_lk
+47e733 CRT::_flush
+47e798 CRT::flsall
+47e83c CRT::_stbuf
+47e8c9 CRT::_ftbuf
+47e8f3 CRT::_output
+47f034 CRT::write_char
+47f069 CRT::write_multi_char
+47f09a CRT::write_string
+47f0d2 CRT::get_int_arg
+47f0df CRT::get_int64_arg
+47f0fd CRT::_openfile
+47f26d CRT::_getstream
+47f335 CRT::_isctype
+47f3e4 CRT::__InternalCxxFrameHandler
+47f47f CRT::FindHandler
+47f632 CRT::FindHandlerForForeignException
+47f6dc CRT::TypeMatch
+47f739 CRT::__FrameUnwindToState
+47f7d7 CRT::CatchIt
+47f852 CRT::CallCatchBlock
+47f91f CRT::CallCatchBlock_finally
+47f997 CRT::BuildCatchObject
+47fb5b CRT::__DestructExceptionObject
+47fbc2 CRT::AdjustPointer
+47fc3c CRT::_mtinit
+47fc90 CRT::_initptd
+47fca3 CRT::_getptd
+47fd0a CRT::_freeptd
+47fdaa CRT::terminate
+47fe0b CRT::_inconsistency
+480040 CRT::mathErrorOneArg ?
+4800a0 CRT::_ffexpm1
+4800cc CRT::testQuietNaN ?
+480128 CRT::testExponentBits ?
+480189 CRT::scaleResult ?
+48022c CRT::_setdefaultprecision
+48027c CRT::_ms_p5_mp_test_fdiv
+4802a5 CRT::_forcdecpt
+4802ff CRT::_cropzeros
+48034d CRT::_positive
+4803a3 CRT::_cftoe
+480404 CRT::_cftoe2
+4804c6 CRT::_cftof
+48051b CRT::_cftof2
+4805c2 CRT::_cftog
+4806a6 CRT::_shift
+4806cb CRT::_msize
+480718 CRT::_except_handler3
+4807f0 CRT::_dosmaperr
+480863 CRT::_errno
+48086c CRT::__doserrno
+4808e8 CRT::_flsbuf
+480a00 CRT::_mtinitlocks
+480a29 CRT::_lock
+480b63 CRT::_math_exit_480b63 ?
+480b6a CRT::_math_exit_480b6a ?
+481516 CRT::fdiv_main_routine
+48171c CRT::_adj_fdiv ?
+481a9b CRT::_input
+4824c0 CRT::_hextodec
+4824f7 CRT::_inc
+482511 CRT::_un_inc
+482528 CRT::_whiteout
+48254c CRT::__loctotime_t
+48260e CRT::_filbuf
+4826ea CRT::_read
+48274f CRT::_read_lk
+482930 CRT::memmove
+482c65 CRT::_write
+482cca CRT::_write_lk
+482e55 CRT::__crtLCMapStringA
+483079 CRT::__tzset
+4830a7 CRT::_tzset_lk
+48332e CRT::_isindst
+48334f CRT::_isindst_lk
+4834fb CRT::cvtdate
+48363b CRT::gmtime
+483745 CRT::_XcptFilter
+483883 CRT::xcptlookup
+4838bd CRT::_wincmdln
+483915 CRT::_setenvp
+4839ce CRT::_setargv
+483a67 CRT::parse_cmdline
+483c1b CRT::__crtGetEnvironmentStringsA
+483d4d CRT::_ioinit
+483f09 CRT::_heap_init
+483f45 CRT::_FF_MSGBANNER
+483f7e CRT::_NMSG_WRITE
+4840d1 CRT::calloc
+48415e CRT::_lseek
+4841c3 CRT::_lseek_lk
+484236 CRT::_handle_qnan1
+48428a CRT::_except1
+484322 CRT::_raise_exc
+4845d5 CRT::_handle_exc
+4847ec CRT::_umatherr
+484874 CRT::_set_errno
+48489c CRT::_get_fname
+4848c1 CRT::_errcode
+484900 CRT::_set_exp
+484929 CRT::_sptype
+484983 CRT::_decomp
+484a44 CRT::_statfp
+484a52 CRT::_clrfp
+484a61 CRT::_ctrlfp
+484ada CRT::__sbh_heap_init
+484b18 CRT::__sbh_find_block
+484b43 CRT::__sbh_free_block
+484e6e CRT::__sbh_alloc_block
+485177 CRT::__sbh_alloc_new_region
+485228 CRT::__sbh_alloc_new_group
+485323 CRT::__sbh_resize_block
+485619 CRT::_fltin
+4858a7 CRT::_powhlp
+4859d7 CRT::_d_inttype
+485abd CRT::_alloc_osfhnd
+485be0 CRT::_set_osfhnd
+485c5c CRT::_free_osfhnd
+485cdb CRT::_get_osfhandle
+485d1d CRT::_lock_fhandle
+485d7c CRT::_unlock_fhandle
+485d9e CRT::_commit
+485e31 CRT::_isatty
+485e5a CRT::wctomb
+485eb3 CRT::_wctomb_lk
+485f95 CRT::_open
+485fac CRT::_sopen
+48627b CRT::__crtGetStringTypeA
+4863c4 CRT::__CxxUnhandledExceptionFilter
+486428 CRT::_ValidateRead
+486460 CRT::_ValidateExecute
+4867b5 CRT::abort
+4867cc CRT::_87except
+48689c CRT::_control87
+4868d1 CRT::_controlfp
+4868e7 CRT::_abstract_cw
+486979 CRT::_hw_cw
+486a02 CRT::_ZeroTail
+486a4b CRT::_IncMan
+486aa1 CRT::_RoundMan
+486b2d CRT::_CopyMan
+486b48 CRT::_FillZeroMan
+486b54 CRT::_IsZeroMan
+486b6f CRT::_ShrMan
+486bfc CRT::_ld12cvt
+486d68 CRT::_ld12tod
+486d7e CRT::_ld12tof
+486d94 CRT::_atodbl
+486dc1 CRT::_atoflt
+486dee CRT::_fptostr
+486e65 CRT::_fltout
+486ec1 CRT::__dtold
+486f80 CRT::_getbuf
+486fc4 CRT::mbtowc
+487021 CRT::_mbtowc_lk
+48710f CRT::_ungetc_lk
+487180 CRT::strcspn
+4871c0 CRT::_chkstk
+4871ef CRT::_getenv_lk
+48726c CRT::_ismbblead
+48727d CRT::x_ismbbtype
+4872ae CRT::_setmbcp
+48745b CRT::getSystemCP
+4874a5 CRT::CPtoLCID
+4874d8 CRT::setSBCS
+487501 CRT::setSBUpLow
+487686 CRT::__initmbctable
+4876a2 CRT::__crtMessageBoxA
+48772e CRT::__strgtold12
+487bff CRT::_fpclass
+487c91 CRT::_chsize_lk
+487db6 CRT::raise
+487f75 CRT::__addl
+487ff4 CRT::__shl_12
+488022 CRT::__shr_12
+48804f CRT::__mtold12
+488116 CRT::I10_OUTPUT
+488480 CRT::_strnicmp
+4885c0 CRT::__wtomb_environ
+48862e CRT::__ld12mul
+48884e CRT::__multtenpow12
+4888ca CRT::_setmode_lk
+48892b CRT::__crtCompareStringA
+488ba8 CRT::strncnt
+488bd3 CRT::__crtsetenv
+488d5a CRT::findenv
+488db2 CRT::copy_environ
+488e19 CRT::_mbschr
+488eb0 CRT::_strdup
+4890a0 CRT::__dtoxmode
+489413 CRT::IsRootUNCName
+4894aa CRT::_getdcwd_lk
+48957f CRT::_validdrive
+4895e2 CRT::_fstat
+489875 CRT::_mbsicmp
+489a0a CRT::_mbsrchr
+489a7c CRT::_fullpath
+489b21 CRT::_getdrive
+489b64 CRT::_mbctolower
+489bdf CRT::_mbspbrk
+406540 Game::setStringObject_c ?
+411c90 RCharacter::isFidgetInGroup
+4209e0 RLedger::List_deletingDestructor
+427ea9 PlayAnimAction::staticInit
+42b6c4 MoveXYAction::onTargetDeleted
+42dae5 SoundAction::onFinished
+430e01 RDatFile::getDeltaTimeFromArgument
+448b80 OMChildWindow::setCallback_34
+44c3a0 OMRegion::intersection
+4559f0 OMWaveSound::restartDevice
+4570a0 OMResource::findCacheEntry
+457c50 CacheJob::comparePriority
+45d1b0 CacheJob::writeRawFile
+45e380 ScriptEngine::staticInit_commandList
+468490 OMTrinket::formatVisible
+46ed30 OMAnimation::getFrameHeight
+4748a0 DialogTrinket::createFromTemplateIfNone
+477760 RText::setWrap
+47c3b0 CRT::_CIsqrt
+47c3cd CRT::sqrt_default
+47c909 CRT::vectorConstructorIterator_finally
+47e5a8 CRT::_unlock_file
+47e5d7 CRT::_unlock_file2
+47f0ef CRT::get_short_arg
+486480 CRT::memcpy
+487f38 CRT::siglookup
+
+40d860 RAnimation::setFinishedCallback
+428c40 CharacterAnimAction::staticInit
+443c00 List::deletingDestructor
+449f90 OMSound::setFinishedCallback
+464090 OMTrinketWorld::staticInit
+4684b0 OMTrinket::getVirtualValueText ?
+4684d0 OMTrinket::getVirtualValueText_0x90 ?
+4684f0 OMTrinket::getVirtualValueText_0x68 ?
+
+4300b5 CharacterQueueAction::getFlagAt ?
+
+407430 ListIterator::assign
+425030 ListIterator::assign_second
+436bd0 ListIterator::assign_third
+411010 OMTrinket::getPointAt_0x98 ?
+4112a0 RAnimation::getPointAt_0xd8 ?
+428c10 RAnimation::getPairAt_0x1e8 ?
+42663d ActionGroup::getActionCount
+443bd0 ListIterator::currentItem
+446bd0 OMRect::getTopLeft
+45c6b0 OMIStream::copyConstruct
+450410 OMFont::~OMFont
+450440 OMFont::deletingDestructor
+451870 OMIStream::~OMIStream
+451880 OMIStream::deletingDestructor
+45e990 ScriptEngine::ScriptEngine
+46abf0 OMAnimation::stepSequence
+48023e CRT::_ms_p5_test_fdiv
+47e262 CRT::_CIpow_core
+47e240 CRT::pow
+484a84 CRT::_set_statfp
+p DragCursorMethodCallback MethodCallback
+v 4919cc DragCursorMethodCallback

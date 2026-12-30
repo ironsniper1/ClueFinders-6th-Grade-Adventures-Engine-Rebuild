@@ -1,0 +1,6 @@
+00408b24	puVar2	FontEntry *
+00473d46	pvVar1	ScriptFunction *
+00451fba	LVar4	OMChildWindow *
+00430b11	piVar4	RAction *
+00408d27	puVar4	FontEntry *
+0046b35e	piVar1	ScriptMember *

@@ -1,0 +1,2 @@
+10012e10 CRT::_query_new_handler
+100132f0 CRT::_get_sbh_threshold

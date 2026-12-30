@@ -1,0 +1,29 @@
+# build output, test pictures and logs
+build/
+out/
+bin/
+obj/
+__pycache__/
+*.o
+*.exe
+*.bmp
+*.png
+*.wav
+*.log
+/engine/tools/hostrun
+/engine/tools/mpsrun
+
+# saved players
+*.dat
+
+# the original game's files, and anything made from them: never commit these
+/Data/
+/INSTALL/
+/decompiled/
+/engine/ref/
+*.[Rr][Ss][Cc]
+*.[Mm][Pp][Ss]
+*.[Ss][Mm][Kk]
+*.[Dd][Ll][Ll]
+*.[Pp][Ll][Ss]
+*.[Ii][Ss][Oo]

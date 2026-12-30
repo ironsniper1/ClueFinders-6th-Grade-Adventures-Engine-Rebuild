@@ -1,0 +1,22 @@
+
+00409000 __xc_a
+00409004 __xc_z
+00409008 __xi_a
+00409014 __xi_z
+00409018 __xp_a
+00409020 __xp_z
+00409024 __xt_a
+00409028 __xt_z
+004093f4 _lockHeap
+00409414 _lockExit
+00409424 _lockMultibyte
+00409434 _lockThreadData
+0040bfc0 _osver
+0040bfc4 _winver
+0040bfc8 _winmajor
+0040bfcc _winminor
+0040c17c pfnMessageBoxA:void *
+0040c180 pfnGetActiveWindow:void *
+0040c184 pfnGetLastActivePopup:void *
+
+40bfdc _environ:void *

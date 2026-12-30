@@ -1,0 +1,110 @@
+# PreAssess.exe globals read from the code
+4ab308 savedAssessmentFlag ?; 4ab31c dissolveShiftRegister:ushort; 4ac4e4 sfxFlag:short; 4ac4e6 musicFlag:short ?; 4ac4e8 thirdSoundFlag:short ?
+4ae618 soundBufferSize:int; 4ae61c soundBufferCount; 4ae620 mixAheadCount; 4ae624 lowWaterCount; 4ae988 defaultTrinketVisible; 4aebd4 stringOperators:char *
+4aef10 defaultAnimationSetting13c ?; 4aef14 defaultPlaySounds ?; 4aef18 defaultAnimationSetting124 ?; 4aef1c animationsStartOffscreen; 4aef28 defaultSoundsEnabled ?; 4aef2c defaultStepDelay
+4b0450 currentDescriptorFile:RDescriptorFile *; 4b04a8 userCount; 4b04ac userIniFile:void *; 4b0534 currentSceneID:short; 4b0536 paletteInitFlags:short; 4b0538 scriptPalette:OMColor[256]
+4b1df0 menuOfFourItems:OMMenu *; 4b29f8 userWasAdded; 4b29fc menuOfOneItem:OMMenu *; 4b2a00 screenWidth; 4b2a04 menuWithGaps:OMMenu *; 4b2a0c screenHeight
+4b2b04 savedAssessmentValue ?; 4b2b0c resourcePathIsBuilt; 4b2b94 dissolveOffsetX:short; 4b2b96 dissolveOffsetY:short
+4b2bc0 liveMultiTrinkets:List; 4b2bfc multiTrinketListIsReady; 4b2c10 numberTables:List; 4b2c40 attributeContainers:List; 4b2c74 attributeContainerListIsReady
+4b2c90 liveAnimations:List; 4b2ccc animationListIsReady; 4b2ce8 liveAnswers:List; 4b2d10 answerRect:OMRect; 4b2d2c answerListIsReady
+4b2d40 liveCharacters:List; 4b2d88 characterList2:List; 4b2da8 characterListIsReady; 4b2e00 liveContainers:List; 4b2e28 containerListIsReady
+4b2e40 currentUserIniFile:void *; 4b2e44 currentHippo:short ?
+4b2e48 mrData:MRDataRecord[40]
+4b4b10 textAnchorPoint:OMPoint; 4b4b68 livePuzzles:List; 4b4b9c puzzleListIsReady; 4b4c30 sliderMousePoint:OMPoint; 4b4c48 sliderValueAtMouseDown
+4b5868 paletteChangedHook:void *; 4b5880 activeMovie:RSmackerMovie *; 4b58cc fireDblClickSignal
+4b6140 isInWindowMessage ?; 4b6150 mainWindows:List; 4b61b8 ignoreWindowPosChanges; 4b61bc allowWindowMoves
+4b6200 floatingWindows:List; 4b6228 lastClientWidth; 4b622c lastClientHeight; 4b6230 childWindows:List; 4b6264 isActivating; 4b6268 suppressActivation
+4b6270 emptyRect:OMRect; 4b6288 dll16Modules:List; 4b62d8 pausedSounds:List; 4b6300 playingSounds:List; 4b6328 activeSounds:List; 4b6350 heldSounds:List; 4b6388 queuedSounds:List
+4b63ac soundIsSuspended; 4b63b8 readAheadSound:OMWaveSound *; 4b63d8 lastCommandMenu:OMMenu *; 4b6410 resourceCache:List; 4b6438 cacheJobs:List
+4b6470 resModules:List; 4b6494 resourceTypeNames:char * *; 4b6498 resourceNameIDs:short *; 4b64a0 menuBars:List; 4b64c8 resourceFiles:List
+4b6640 tokenSearchIndex; 4b6644 tokenSearchScope; 4b664c nextElementIndex; 4b6660 mouseEventKind; 4b6664 mouseEventPoint:OMPoint; 4b6674 dirtyRegionIndex; 4b6688 flashColor:OMColor; 4b6698 lastMousePoint:OMPoint
+4b66a0 openHandCursor:OMCursor *; 4b66a4 grabCursor:OMCursor *; 4b66b0 foundFunctionName:char *; 4b66b4 lastFrameTime; 4b66c0 functionIterator:ListIterator
+4b6794 scriptNameToLoad:char *; 4b6828 searchedFunctionName:char *; 4b682c searchedObject:ScriptObject *; 4b6858 engineToReload:ScriptEngine *; 4b685c reloadStatus; 4b6860 frameIsDue
+4b688c loadAnimationResource:void *; 4b68a0 loadAnimationSound:void *; 4b68d0 syncedAnimations:List; 4b68f4 currentAnimation:OMAnimation *; 4b6928 buttonOpenHandCursor:OMCursor *; 4b6940 buttonGrabCursor:OMCursor *
+4b2cb4 animationOpenHandCursor:OMCursor *; 4b2cc8 animationGrabCursor:OMCursor *; 4b2d20 answerOpenHandCursor:OMCursor *; 4b2ce0 answerGrabCursor:OMCursor *; 4b2d64 characterOpenHandCursor:OMCursor *; 4b2d80 characterGrabCursor:OMCursor *
+4b2d24 playAnswerSound:void * ?; 4b2d28 playGoHomeSound:void *; 4b2dac getCursorByID:void *; 4ac258 keepSpeechAnimations ?; 4b2e20 playContainerSound:void * ?; 4b2e24 playRestackSound:void *
+49d6e4 menuFourItemStates; 49d784 menuOneItemStates; 49d7ac menuWithGapsItemStates
+4ae85c debugConsole:void *; 4b2cd0 defaultAnimationOption ?; 4b6180 applicationInstance:void *; 4b61a8 mainWindow:OMMainWindow *; 4b6258 focusedWindow:OMChildWindow * ?; 4b63ec memCanvasWasCreated; 4b63f8 systemPalette ?; 4b6850 variableTime ?; 4b6880 keyboardWorld:OMTrinketWorld *; 4ae98c clampMovesToWorld; 4b665c keyboardFocusTrinket:OMTrinket *; 4b618c directDrawLibrary:void *; 4b63e8 menuTextBuffer:char *; 4b645c cacheIdleTask:IdleTask *
+4ae96c propertyName_x:char *; 4ae970 propertyName_y:char *; 4ae974 propertyName_z:char *; 4ae984 propertyName_tag:char *; 4ae94c signalName_hit:char *; 4ae84c defaultVerbText:char *
+4abe04 defaultGoHomeSound:short; 4abe06 defaultPickUpSound:short; 4abe08 defaultSnapSound:short
+
+004ab000 __xc_a
+004ab1b0 __xc_z
+004ab1b4 __xi_a
+004ab1c8 __xi_z
+004ab1cc __xp_a
+004ab1d4 __xp_z
+004ab1d8 __xt_a
+004ab1e0 __xt_z
+004af0ac __NLG_Destination_address
+004af0b4 __NLG_Destination_framePointer
+004b6a58 _osver
+004b6a5c _winver
+004b6a60 _winmajor
+004b6a64 _winminor
+004b6aa0 gmtCache_yearMonth
+004b6aa4 gmtCache_weekdayDay
+004b6aa8 gmtCache_hourMinute
+004b6aac gmtCache_secondMs
+004b6bc4 timeZone_StandardDate_wYear:short
+004b6bc6 timeZone_StandardDate_wMonth:short
+004b6bc8 timeZone_StandardDate_wDayOfWeek:short
+004b6bca timeZone_StandardDate_wDay:short
+004b6bcc timeZone_StandardDate_wHour:short
+004b6bce timeZone_StandardDate_wMinute:short
+004b6bd0 timeZone_StandardDate_wSecond:short
+004b6bd2 timeZone_StandardDate_wMilliseconds:short
+004b6c18 timeZone_DaylightDate_wYear:short
+004b6c1a timeZone_DaylightDate_wMonth:short
+004b6c1c timeZone_DaylightDate_wDayOfWeek:short
+004b6c1e timeZone_DaylightDate_wDay:short
+004b6c20 timeZone_DaylightDate_wHour:short
+004b6c22 timeZone_DaylightDate_wMinute:short
+004b6c24 timeZone_DaylightDate_wSecond:short
+004b6c26 timeZone_DaylightDate_wMilliseconds:short
+004b6dec pfnMessageBoxA:void *
+004b6df0 pfnGetActiveWindow:void *
+004b6df4 pfnGetLastActivePopup:void *
+004b6df8 ctrlc_action:void *
+004b6dfc ctrlbreak_action:void *
+004b6e00 abort_action:void *
+004b6e04 term_action:void *
+4ae178 keyCodeTable; 4aeab0 scriptKeywordOpcodes; 49d6e4 menuFourItemStates; 4af9ac dstStart_yearDay; 4af9b0 dstStart_ms; 4af9bc dstEnd_yearDay; 4af9c0 dstEnd_ms; 4af74c _lockHeap; 4af76c _lockExit; 4af78c _lockThreadData ?; 49ee70 roadSlopeLimits ?; 4b2b98 userFilePathInitFlags ?
+
+4b0450 currentDescriptorFile:RDescriptorFile *; 49ed98 roadProjectionTable; 4b61a4 usesDirectDraw; 4b650c lastCreatedObject; 4b2dac cursorByIDHook:void *; 4b6628 nextVariable; 4b0530 gameMainWindow:OMMainWindow *; 4b6254 activeChildWindow:OMChildWindow *; 49ed38 signVerticalOffsets ?
+4b619c usesPaletteCanvas; 4b6198 pfnDirectDrawEnumerate:void * ?; 4b6194 pfnDirectDrawCreate:void * ?
+
+4b2b9c emptyHelpKey
+
+4b2b08 menuMode; 4b637c lastMixTime; 4b63c0 mixAccumulator:short *; 4b63c4 waveOutBuffers:byte **; 4b63c8 mixBuffers:SoundBuffer *; 4b62d0 cachedDll16Entry:Dll16Module *; 4b64fc textFieldText:void *; 4b6500 cacheLock:void *; 4b6fd0 numberTableFile:void *; 4b6fd4 resultFile:void *; 4b688c loadResourceCallback:void *; 4b68b0 sharedPalettes:List
+4aecfc chooseScriptFileInitialValue ?
+4b6830 scriptEngines:List
+4afc60 infinityConstant; 4afcc0 notANumberConstant; 4af128 powName; 4b6ab0 skipMathErrorChecks
+4ae534 currentCursor:OMCursor *; 4b61e0 defaultCursor:OMCursor; 4b04ac userIniFile:RDatFile *; 4b2e40 currentUserIniFile:RDatFile *; 4b661c objectCreatedCallback:Callback *; 4b68a8 currentFrameCallback:Callback *; 4b62bc dll16DosHeader:DosHeader *; 4b62c0 dll16NeHeader:NeHeader *; 4b62c4 dll16ResourceTable:NeResourceTable *
+4b03d8 actionDestroyedCallback:Callback *; 4b2c00 multiTrinketDestroyedCallback:Callback *; 4b2cd4 animationDestroyedCallback:Callback *; 4b2db0 speechStartedCallback:Callback *; 4b2db4 speechStartedCallback2:Callback *; 4b4b50 textDestroyedCallback:Callback *; 4b4ba0 puzzleDestroyedCallback:Callback *
+4b6610 plsDlls:List *
+49ea34 roadSpeedLimits:int[5]
+49ea48 roadSignDelays:int[72]
+49eb68 roadLetterDelays:int[115]
+49ed38 signVerticalOffsets:int[24]
+49f080 hornCrashFrames:int[4]
+4b67a0 operandTokens:short *
+4b11f0 activeScriptPalette:OMColor[256]
+4b1df8 capturedPalette:OMColor[256]
+4b4c68 moviePalette:OMColor[256]
+4b667c dirtyRegions:OMRegion[2]
+4b1138 userValueText:char[36]
+4b115c userKeyText:char[12]
+4b2bf8 multiTrinketRegion:OMRegion
+4b66b8 parserTablesOwner
+4b66dc includeNameText
+4ad070 lastAnswerText:char[32]
+4b04b0 waveDllPath:char[128]
+4b116c aoDllPath:char[128]
+4b2a20 aoFileName:char[32]
+4b2a40 wavFileName:char[32]
+4b2a60 sfxFileName:char[32]
+4b2a80 vocFileName:char[32]
+4b2aa0 rrgbFileName:char[32]
+4b2ac0 musFileName:char[32]
+4b2ae0 txtFileName:char[32]

@@ -1,0 +1,18 @@
+
+00406000 __xc_a
+00406004 __xc_z
+00406008 __xi_a
+00406010 __xi_z
+00406014 __xp_a
+00406018 __xp_z
+0040601c __xt_a
+00406020 __xt_z
+00408a3c _osver
+00408a40 _winver
+00408a44 _winmajor
+00408a48 _winminor
+00408b94 pfnMessageBoxA:void *
+00408b98 pfnGetActiveWindow:void *
+00408b9c pfnGetLastActivePopup:void *
+
+408a58 _environ:void *

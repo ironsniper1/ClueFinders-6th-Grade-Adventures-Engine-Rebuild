@@ -1,0 +1,417 @@
+@SearchPath 10
+0 folder:char *; 4 holdsEverything; 8 nameCount; c names:char **
+@ExpressionPart c
+0 kind:char; 4 text:char *; 8 length
+@ScriptEngine 790
+0 openScriptStream:void *; 4 debugEnabled
+@DosHeader 40
+0 magic:ushort; 2 lastPageBytes:ushort; 4 pageCount:ushort; 6 relocationCount:ushort; 8 headerParagraphs:ushort; a minAlloc:ushort; c maxAlloc:ushort; e initialSS:ushort; 10 initialSP:ushort; 12 checksum:ushort; 14 initialIP:ushort; 16 initialCS:ushort; 18 relocationTableOffset:ushort; 1a overlayNumber:ushort
+@ScriptCommand 8
+0 name:char *; 4 displayName:char *
+@IncludeFile 8
+0 name:char *; 4 line
+@DatasetFilter 4
+0 vtable:void *
+@DatasetEntry c
+0 vtable:void *; 4 patternLength; 8 pattern:char *
+@DatasetRecord 8
+0 lineCount; 4 lines:char **
+@DatasetLevel c
+0 recordCount; 4 currentRecord; 8 records:DatasetRecord *
+@RDatasetBank 28
+14 datasets:DatasetFilter **; 24 entries:DatasetLevel *
+@StreamLocation c
+0 isFound; 4 length; 8 offset
+@RiffChunk 18
+0 id:char[4]; 4 size; 8 formatTag:short; a channelCount:short; c sampleRate; 10 bytesPerSecond; 14 blockAlign:short; 16 bitsPerSample:short
+@SoundFileHeader 400
+0 format:ushort; 8 waveTag:char[4]; c firstChunkBytes:byte[6]; 12 length2; 16 sampleRate2; 18 length1; 1c sampleRate1; 22 encoding2:char; 24 frameCount2; 28 encoding1:char; 2a frameCount1
+@OMWaveSound 7c
+4c sampleRate
+@ResourceIdRange 8
+0 id:short; 4 source:OMResourceSource *
+@ResourceTypeEntry 10
+0 rangeCount; 4 ranges:ResourceIdRange *; 8 typeName:char *; c isSorted
+@HotSpotEntry c
+0 id; 4 position:OMPoint
+@OMTextField 4c
+0 vtable:void *; 4 backgroundBrush:void *; 8 id; c rect:OMRect; 1c textColor:OMColor; 28 backColor:OMColor; 34 font:OMFont *; 38 hwnd:void *; 3c parentWindow:OMChildWindow *; 40 keyCallback:Callback *; 44 changeCallback:Callback *; 48 focusCallback:Callback *
+@AnimationStep 8
+0 offsetX:short; 2 offsetY:short; 4 frame:short; 6 soundId:short
+@ActionEntry 8
+0 action:RAction *; 4 isNotOwned
+@DosHeader 40
+0 magic:short; 3c newHeaderOffset
+@NeTypeInfo 8
+0 typeId:short; 2 resourceCount:short; 4 reserved
+@NeResourceTable a
+0 alignmentShift:short; 2 firstType:NeTypeInfo
+@NeHeader 40
+0 magic:short; 24 resourceTableOffset:short; 26 residentNameTableOffset:short
+@SoundEffect c
+0 wave:OMWaveSound *; 4 stream:OMIStream *; 8 id
+@FontKey c
+0 name:char *; 4 style; 8 size
+@ScriptMember 10
+0 vtable:void *; 4 kind; 8 name:char *; c callback:Callback *
+@ScriptClass 10
+0 name:char *; 4 factory:void *; 8 parentClass ?; c onAttachCallback:Callback *
+@IdleTask 10
+8 callback:Callback *
+@CallbackHolder 10
+c callback:Callback *
+@MethodCallback 14
+0 vtable:void *; 4 argument; 8 target:void *; c methodWithArg:void *; 10 method:void *
+@OMMenuItem 10
+0 commandId; 4 state ?; 8 callback:Callback *; c subMenu:OMMenu *
+@ActionClass 8
+0 name:char *; 4 factory:void *
+@CacheJob 5c
+28 useCount
+@ScriptObject 14
+10 className:char *
+@ActionGroup 64
+24 actions:List; 44 ownedEntries:List
+@RCompositeAction 68
+44 ownedEntries:List
+@RQueue 70
+44 ownedEntries:List
+@RRandomAction 8c
+44 ownedEntries:List
+@RTimer 34
+24 callback:Callback *
+@PlsDll 1c
+0 name:char *; 10 isActive; 14 activateArgument ?; 18 isCached
+@OMAnimation 1b8
+118 steps:AnimationStep *; 138 sequences:AnimationStep **
+@AttachedWave 10
+0 sound:OMWaveSound *; 4 stream:OMIStream *; 8 id:short; c isPlaying
+@DragCursorMethodCallback 1c
+0 vtable:void *; 4 argument; 8 target:void *; c methodWithArg:void *; 10 adjustmentWithArg ?; 14 method:void *; 18 adjustment ?
+@WorldPortPlayer 18
+0 name:char[20]; 14 index
+@OMIStreamFile 3c
+34 cacheEntry:CacheJob *
+@OMIStreamDLL16 48
+40 cacheEntry:CacheJob *
+@ScriptObject 14
+0 vtable:void *; 4 members:List *; 8 target; c userValue ?; 10 scriptClass:ScriptClass *
+@ScriptMember
+0 vtable:void *; 4 kind; 8 name:char *; c callback:void *
+@ScriptProperty
+10 getCallback:Callback *
+@ScriptSignal
+10 cloneCallback:Callback * ?
+@ScriptClass
+0 name:char *; 4 factory:void *; 8 parentClass ?; c onAttachCallback:void *
+@ScriptToken
+0 isInitialised; 4 capacity; 8 count; c entries:ScriptValue **
+@ScriptValue 30
+0 length; 4 name:char *; 8 text:char *; c referenceState; 10 referenceIndex; 14 reserved14 ?; 18 tokenKind; 1c valueType; 20 value; 24 valueHigh ?; 28 indexTokens:short *; 2c textIsCurrent ?
+@FunctionCallback
+0 vtable:void *; 4 argument; 8 function:void *
+@Callback
+0 vtable:void *; 4 argument; 8 target
+@MethodCallback
+0 vtable:void *; 4 argument; 8 target:void *; c methodWithArg:void *; 10 method:void *; 14 function14:void * ?; 18 extraArgument ?
+@List 20
+0 compare:void *; 4 head:ListNode *; 8 tail:ListNode *; c iterationNodes:void *[3]; 18 iterationDepth; 1c count
+@ListNode c
+0 data:void *; 4 previous:ListNode *; 8 next:ListNode *
+@ListIterator 8
+0 node:ListNode *; 4 list:List *
+@IdleTask 10
+0 vtable:void *; 4 repeatMode ?; 8 callback:void *; c isPaused
+@OMPoint 8
+0 x; 4 y
+@OMRect 10
+0 left; 4 top; 8 right; c bottom
+@OMTrinket d0
+14 drawMode; 18 dirtyState0; 1c dirtyState1; 20 dirtyRegion0:void *; 24 dirtyRegion1:void *; 28 world:OMTrinketWorld *; 2c trackingState; 30 flags; 34 isConstrained
+38 snapRect:OMRect; 48 rect:OMRect; 58 z; 5c id; 60 tag; 64 limitRect:OMRect; 74 forceRedraw ?; 78 touchy; 7c snapStepX; 80 snapStepY; 84 snapOriginX; 88 snapOriginY
+8c dragOffsetX ?; 90 dragOffsetY ?; 94 pendingMoveX; 98 pendingMoveY; 9c visible; a0 movable; a4 inDragLayer
+a8 flyOnCallback:Callback *; ac flyOffCallback:Callback *; b0 placeCallback:Callback *; b4 dropCallback:Callback *; b8 dblClickCallback:Callback *; bc moveCallback:Callback * ?; c0 mouseDownCallback:Callback *; c4 mouseUpCallback:Callback *; c8 grabCursor:OMCursor *; cc openHandCursor:OMCursor *
+@OMAnimation 1b8
+d0 isAnimating ?; d4 shadeTables ?; d8 shadeTable2 ?; dc colorMap:void * ?; e0 frameCanvases:OMMemCanvas **; e4 frameCanvasIndex; e8 defaultX; ec defaultY; f0 defaultZ; f4 frameDelayOverride; f8 useDefaultPosition; fc soundEnabled; 100 waitForSound
+104 activeSoundCount; 108 waitingForSounds; 10c frameNotification; 110 repeatCount; 114 frameTimeLeft ?; 118 steps:short *; 11c resHandle:OMResHandle *; 120 stream:OMIStream *; 124 sequenceCount; 128 frameCount; 12c defaultFrameDelay; 130 frameData:byte *; 134 frameOffsets:int *; 138 sequences:void *; 13c sequenceIsOwned:byte *
+140 nextStepTime; 144 syncToSchedule ?; 148 playState; 14c currentFrame:short *; 150 currentStep; 154 currentSequence; 158 shownStep; 15c hitTestWholeRect; 160 invalidateWholeRect; 164 skipFinishedCallback; 168 pausedStep ?; 16c finishWhenSoundsEnd
+170 loopCallback:Callback *; 174 finishedCallback:Callback *; 178 soundsFinishedCallback:Callback *; 17c frameCallback:Callback *; 180 specialCallback:Callback *; 184 drawDirection; 188 sequenceModified; 18c stepCount; 190 soundChannel ?; 194 soundFlag ?; 198 attachedWaves:List;
+@RAOPath d8
+34 trinkets:List; 94 lastStepTime; 98 x; 9c y
+@RAction 24
+14 interruptible; 18 active; 1c finishedCallback:Callback *; 20 deletedCallback:Callback *
+@OMTrinketWorld
+@RHotSpot dc
+d0 outlined; d4 userData; d8 cursor
+@RAOPath a0
+@RLine b8
+a0 stepX; a4 stepY; a8 endX ?; ac endY ?; b0 stepsLeft; b4 isMoving
+@RBounce d4
+a0 speedX; a4 speedY; a8 bounceCount; ac reservedAc ?; b0 boundsLeft; b4 boundsTop; b8 boundsRight; bc boundsBottom; c0 resetValue ?; c4 timeLimit; c8 startTime; cc sfx; d0 isStopped
+@RCurve cc
+a0 deltaX; a4 deltaY; a8 curvePoints:void *; ac stepScale; b0 radius ?; b4 currentStep; b8 lastStep; bc skip; c0 skipCounter; c4 isRunning; c8 flipDirection:byte; c9 currentFlip:byte
+@RSimpleLine f8
+d0 animation:RAnimation *; d4 lastTime; d8 positionX; dc positionY; e0 startX; e4 startY; e8 stepX; ec stepY; f0 stepsLeft; f4 isMoving
+@RAnimation 1fc
+1b8 deletionListeners:List; 1d8 mouseUpCallback:Callback *; 1dc frameCallback:Callback *; 1e0 ownOpenHandCursor:OMCursor *; 1e4 ownGrabCursor:OMCursor *; 1e8 dragOffsetX; 1ec dragOffsetY; 1f0 attachedPath:RAOPath * ?; 1f4 usesFrameCallback ?; 1f8 lastVisibleFrame ?
+@ActionGroup 44
+24 actions:List
+@RCompositeAction 68
+44 childActions:List ?; 64 finishedCount
+@RQueue 70
+44 queuedActions:List ?; 64 finishedCount; 6c iterator:ListIterator *
+@RRandomAction 8c
+44 childActions:List ?; 64 currentAction:RAction *; 6c unusedActions:List
+@AnimAction 3c
+24 frameDelay; 28 x; 2c y; 30 z; 34 animation:RAnimation *; 38 resourceId
+@CharacterAnimAction 3c
+24 sequence ?; 28 playCount ?; 2c character:RCharacter *; 30 resourceId; 34 unused34 ?; 38 playMode ?
+@CharacterAction 30
+24 character:RCharacter *; 2c object2c ?
+@CharacterQueueAction 44
+24 character:RCharacter *; 40 variableText ?
+@CharacterSayNumberAction 30
+24 character:RCharacter *; 28 numberText:char *; 2c showMouth ?
+@CharacterSpeechAction 30
+24 character:RCharacter *; 28 soundId; 2c showMouth ?
+@HideCharacterAction 28
+24 character:RCharacter *
+@ShowCharacterAction 28
+24 character:RCharacter *
+@DelayAction 34
+24 startTime; 28 delay; 2c timeLeft; 30 idleTask:IdleTask *
+@RandomDelayAction 38
+24 startTime; 28 minimumDelay; 2c delayRange; 30 timeLeft; 34 idleTask:IdleTask *
+@MoveXAction 44
+24 savedFrameCallback:Callback *; 28 currentX; 2c accelerationX; 30 startX; 34 endX; 38 speedX; 3c target:OMTrinket *; 40 animation:RAnimation *
+@MoveYAction 44
+24 savedFrameCallback:Callback *; 28 currentY; 2c accelerationY; 30 startY; 34 endY; 38 speedY; 3c target:OMTrinket *; 40 animation:RAnimation *
+@MoveXYAction 58
+24 savedFrameCallback:Callback *; 28 currentX; 2c accelerationX; 30 startX; 34 endX; 38 speedX; 3c currentY; 40 accelerationY; 44 startY; 48 endY; 4c speedY; 50 target:OMTrinket *; 54 animation:RAnimation *
+@MovieAction 48
+24 changesPalette ?; 28 playsSound ?; 2c fileName:char[20]; 40 movieOption ?; 44 movie:RSmackerMovie *
+@PauseQueueAction 2c
+24 queue:RQueue *; 28 hasRun
+@ResumeQueueAction 2c
+24 queue:RQueue *; 28 hasRun
+@PlayAnimAction 2c
+24 animation:RAnimation *; 28 sequence
+@PropertyAction 34
+24 target:ScriptObject *; 28 propertyName:char *; 2c propertyValue:char *; 30 targetKind
+@VerbAction 4c
+24 target:ScriptObject *; 28 arguments:List; 48 targetKind
+@SoundAction 34
+24 loadInMemory; 28 soundStream:OMIStream *; 2c sound:OMWaveSound *; 30 soundId
+@Bridge 160
+14 plankResource; 18 dateResource; 1c slotResource; 20 fontId; 24 locationCount; 28 plankZ; 2c correctCount; 30 plankCount; 34 locationsText:char *; 38 distractorsText:char *; 3c datesText:char *
+40 dates:List; 60 locations:List; 80 slotRects:List; a0 plankAnimations:List; c0 dateAnimations:List; e0 distractors:List; 100 planks:List; 120 dateTexts:List; 140 slotPositions:List
+@CacheJob 5c
+0 destinationKind ?; 4 finishedCallback:Callback *; 8 priority; c isFinished; 10 isReady; 14 bytesLeft; 18 sourceName:char *; 1c sourceFile; 20 sourceSize; 24 reserved24 ?; 28 reserved28 ?; 2c memory:void *; 30 memorySize ?; 34 destinationName:char *; 38 destinationFile; 3c destinationError ?; 40 buffer:void *; 44 state; 48 chunkSize; 4c startEvent:void *; 50 doneEvent:void *; 54 thread; 58 sectorSize
+@CallbackHolder
+c callback:void *
+@ChemicalPart 8
+0 text:char *; 4 isNormalSize ?
+@ControlList
+e0 items:List
+@DialogTrinket 108
+d0 dialogRect:OMRect; e0 controls:List; 100 dialogFont:OMTTFont *; 104 templateId:short; 28 world:OMTrinketWorld *
+@DatasetEntry c
+4 fieldLength ?; 8 text:char *
+@DatasetFilter 4
+0 fieldCount ?; 4 fieldNumber; 8 fieldText:char *
+@DatVariable 44
+0 name:char[32]; 20 text:char[32]; 40 time
+@DragCursor ec
+d0 cursorVtable:void *; e8 cursorState ?
+@DragCursorBase
+34 isConstrained; d0 cursorVtable:void *; d4 cursor:OMCursor; e0 hotSpotX; e4 hotSpotY
+@DragCursorTrinket
+d0 cursorVtable:void *; e8 cursorState ?
+@DragCursorTrinketBase
+d0 cursorVtable:void *; e0 hotSpotX; e4 hotSpotY
+@EPALine 108
+d0 colorIndex; d4 lineWidth; d8 isActive; dc startX; e0 startY; e4 endX; e8 endY; ec lineZ; f0 parentWorld:OMTrinketWorld *; f4 endDragCallback:Callback *; f8 lineBounds:OMRect
+@EPAMatch f8
+14 leftArea:OMRect; 24 rightArea:OMRect; 34 entryCount; 38 lineWidth; 3c leftEntries:List; 5c rightEntries:List; 7c lines:List; 9c connections:List; c4 font:OMFont *; c8 textColor; cc answerPairs:int *; d0 dragLine:EPALine *; dc startedOnLeft; e0 startEntryIndex; e4 answerCount
+@MatchEntry 14
+0 answerText:char *; 4 textTrinket:RText *; 8 hotSpot:RHotSpot *; c marker:RAnimation *; 10 index
+@MatchLine c
+0 leftIndex; 4 rightIndex; 8 line:RAnimation *
+@FidgetEntry 18
+0 id
+@GameWorld 184
+144 transitionKind; 148 wipeDeltaX ?; 14c wipeDeltaY ?; 150 transitionSteps; 154 stepSizeX ?; 158 stepSizeY ?; 15c isVerticalWipe ?; 160 lastStepTicks; 164 transitionCallback:Callback *; 168 wipePosition:OMPoint; 170 wipeStart:OMPoint; 178 transitionTask:IdleTask *; 17c splitDirection ?; 180 isSplitOpening ?
+@OMWorldView 18
+4 startCallback:Callback *; 8 stopCallback:Callback *; c mouseMoveCallback:Callback *; 10 dblClickCallback:Callback *; 14 flags
+@GameWorldView
+18 canvas:OMMemCanvas *; 1c scheduledItems:List
+@IdleTaskList
+40 tasks:List
+@Locket 104
+14 textStyle ?; 68 answerText:char *; 6c textArea:OMRect; 7c previousButton:RPButton *; 80 nextButton:RPButton *; 84 lineTexts:RText *[21]; d8 currentLine; dc lineCount; e0 textZ; e4 fontId; e8 clipArea:OMRect; f8 lastScrollTicks; fc scrollTask:IdleTask *; 100 usesImages ?
+@OMApp
+0 startUp:void *; 4 shutDown:void *
+@OMButton e8
+d0 font:OMFont *; d4 buttonState; d8 autoReleaseTime; dc label:char *; e0 releasedCallback:Callback *; e4 underlineIndex
+@OMCanvas 80
+0 vtable:void *; 4 clipRegion:void *; 8 bitsPerPixel; c foreColor:OMColor; 18 backColor:OMColor; 24 lastPaletteColor:OMColor ?; 30 textColor:OMColor; 3c font:OMFont *; 40 defaultFont:OMSysFont *; 44 fillEnabled; 48 frameEnabled; 4c lineWidth; 50 stretchToFit ?; 54 hdc:void *; 58 bitmap:void * ?; 5c hpalette:void *; 60 transparentColor:OMColor; 6c transparentPixel; 70 drawSurface:IDirectDrawSurface *; 74 drawClipper:IDirectDrawClipper *; 78 drawPalette:IDirectDrawPalette *; 7c hasSelectedClip
+@OMMemCanvas 98
+80 height; 84 width; 88 lockedPixels:byte *; 8c bitmap:void *; 90 bitmapInfo:BitmapInfo *; 94 usesSystemMemory ?
+@OMWndCanvas ac
+80 window:OMChildWindow *; 84 cursorObject:OMCursor *; 88 currentCursor:OMCursor *; 8c buffers:List
+@OMChildWindow 8c
+4 textFields:List; 24 activateCallback:Callback *; 28 closeCallback:Callback *; 2c deactivateCallback:Callback *; 30 paintCallback:Callback *; 34 keyDownCallback:Callback *; 38 keyUpCallback:Callback *; 3c maximizeCallback:Callback *; 40 minimizeCallback:Callback *; 44 dblClickCallback:Callback *; 48 mouseDownCallback:Callback *; 4c mouseMoveCallback:Callback *; 50 mouseUpCallback:Callback *; 54 movedCallback:Callback *; 58 restoreCallback:Callback *; 5c sizedCallback:Callback *
+60 canvas:OMWndCanvas *; 64 title:char *; 68 iconHandle:OMResHandle *; 6c focusedTextField:OMTextField *; 70 windowStyle; 74 hwnd:void *; 78 isActive; 7c windowLayer ?; 80 windowField80 ?; 84 previousCursor:OMCursor * ?; 88 isEnabled
+@OMTrinketWorld 144
+8c drawsDirect; 90 bufferIndex; 94 lowestDirtyZ; 98 dirtyFlashDelay; 9c cursorEnabled; a0 needsRender; a4 autoRender; a8 trinkets:List; c8 scrollX; cc scrollY; d0 minimumDrawZ; d4 backdropView:OMWorldView *; d8 worldTime; dc pausedTime; e0 lastTime; e4 idleTask:IdleTask *; e8 renderCallback:Callback *; ec needsFlush; f0 alwaysFlush; f4 skipRepeatIdle; f8 dirtyRegion0:void *; fc dirtyRegion1:void *; 100 backdropRegion0:void *; 104 backdropRegion1:void *; 108 view:OMWorldView *; 10c backCanvas:OMCanvas *; 110 isPaused; 114 lowestZ; 118 highestZ; 11c trackedTrinket:OMTrinket *; 120 inputCallback:Callback *; 124 trinketMouseMoveCallback:Callback *; 128 idleCallback:Callback *; 12c beforeStepCallback:Callback *; 130 afterStepCallback:Callback *; 134 beforeRenderCallback:Callback *; 138 afterRenderCallback:Callback *; 13c afterFlushCallback:Callback *; 140 trinketFlags
+@OMColor c
+0 red:short; 2 green:short; 4 blue:short; 6 padding:short; 8 paletteIndex
+@OMCursor 10
+0 vtable:void *; 4 resourceId:short; 8 resHandle:OMResHandle *; c hcursor:void *
+@OMDib 20
+0 height; 4 width; 8 transparentColor:OMColor; 14 bitsPerPixel; 18 bitmapInfo:BitmapInfo *; 1c maskInfo:BitmapInfo *
+@OMFont
+0 vtable:void *; 4 typeName:char *; 8 hfont:void *; c fontId ?; 10 fontSize ?
+@OMTTFont 18
+14 temporaryFontFile:char *
+@OMNFNTFont 30
+14 fontRecord:NFNTHeader *; 18 characterOffsets:short *; 1c characterWidths:short *; 20 hdc:void *; 24 bitmap:void *; 28 previousBitmap:void *; 2c bitmapInfo:BitmapInfo *
+@OMIStream 2c
+0 vtable:void *; 4 data:byte *; 8 buffer:byte *; c bufferSize; 10 length; 14 bytesLeft; 18 lastBytesLeft; 1c ownsNoBuffer; 20 isWholeInMemory; 24 isOpen; 28 userData
+@OMIStreamDLL16 48
+2c resourceId:short; 30 resourceType:char *; 34 fileName:char *; 38 file; 3c dataOffset; 40 cacheEntry:OMResource *; 44 isOwner
+@OMIStreamFile 3c
+2c fileName:char *; 30 file; 34 cacheEntry:OMResource *; 38 isOwner
+@OMIStreamRes 40
+2c resourceId:short; 30 resourceType:char *; 34 module:OMResModule *; 38 resHandle:OMResHandle *; 3c resourceData:void *
+@OMMainWindow e8
+0 vtable:void *; 8 productName:char *; c isRunning; 10 menuBar:OMMenuBar *; 14 backgroundColor:OMColor; 20 windowRect:OMRect; 30 title:char *; 34 displayMode; 38 keepsWindowOnTop ?; 3c colorDepth; 4 productVersion:char *; 40 idleTasks:List; 60 destroyCallback:Callback *; 64 activateCallback:Callback *; 68 deactivateCallback:Callback *; 6c closeCallback:Callback *; 70 idleCallback:Callback *; 74 maximizeCallback:Callback *; 78 minimizeCallback:Callback *; 7c beforeMessageCallback:Callback *; 80 afterMessageCallback:Callback *; 84 movedCallback:Callback *; 88 leaveForegroundCallback:Callback *; 8c restoreCallback:Callback *; 90 sizedCallback:Callback *; 94 enterForegroundCallback:Callback *; 98 isActive; 9c isInForeground; a0 waitForMessages; a4 hwnd:void *; a8 accelerators:void *; ac classSize; b0 classStyle; b4 classWindowProc:void *; b8 classExtra; bc windowExtra; c0 classInstance:void *; c4 classIcon:void *; c8 classCursor:void *; cc classBackground:void *; d0 classMenuName:char *; d4 className:char *; d8 classSmallIcon:void *; dc directDraw:IDirectDraw *; e0 primarySurface:IDirectDrawSurface *; e4 windowClassName:char *
+@OMMenu 34
+0 vtable:void *; 4 items:List; 24 name:char *; 28 title:char *; 2c hmenu:void *; 30 resHandle:OMResHandle *
+@OMMenuBar 24
+0 menus:List; 20 hmenu:void *
+@OMMenuItem 10
+0 commandId; 8 label:char *; c subMenu:OMMenu *
+@OMRegion
+0 hrgn:void *
+@OMRegionPair
+0 hrgn:void *
+@OMResHandle 14
+0 state; 4 globalHandle:void *; 8 lockCount; c module:OMResModule *; 10 resourceInfo:void *
+@OMResModule 2c
+0 handles:List; 20 loadKind; 24 hmodule:void *; 28 fileName:char *
+@OMResourceFile 10
+0 path:char *; 4 searchKind; 8 fileCount; c fileNames:void *
+@OMResourceSource 10
+0 vtable:void *; 4 listCallback:void * ?; 8 listArgument ?; c fileName:char *
+@OMSound 2c
+0 vtable:void *; 4 startCallback:Callback *; 8 finishedCallback:Callback *; c loopCallback:Callback *; 10 stopCallback:Callback *; 14 volume; 18 buffersAllocated; 1c isInQueue ?; 20 loopCount; 24 loopsPlayed; 28 isPaused
+@OMWaveSound 7c
+2c startTime ?; 30 dataLength; 34 playPosition; 38 startPosition; 3c endPosition ?; 40 dataOffset; 44 stream:OMIStream *; 48 volumeTable:byte *; 4c waveFormat; 50 startBuffers:byte **; 54 nextStartBuffer; 58 loopBuffers:byte **; 5c nextBuffer; 60 loadIndex; 64 buffersLoaded; 68 bytesLoaded; 6c pausedBuffer; 70 firstQueuedBuffer ?; 74 lastQueuedBuffer ?; 78 mixChunks:MixChunk *
+@OMSoundQueue
+4 callback:void *
+@Paragraph c8
+14 sentenceX; 18 sentenceY; 1c lineSpacing; 20 sentenceText:char *; 24 distractorsText:char *; 28 correctText:char *; 2c correctTextPosition:char *; 30 correctWord:char *; 34 distractorX; 38 distractorY; 3c distractorSpacing; 40 distractorBlocks:List; 60 sentenceBlocks:List; 80 leftPieceCount; 84 middlePieceCount; 88 rightPieceCount; 8c heldBlock:ParagraphBlock *; 90 isCompleted ?; 94 wordSpacing; 98 blockZ; 9c dropArea:OMRect; ac slotAnimation:RAnimation *; b0 slotFont:OMFont *; b4 leftPieceWidth ?; b8 middlePieceWidth ?; bc rightPieceWidth ?; c0 pieceHeight ?; c4 measureCanvas:OMCanvas *
+@ParagraphBlock 54
+0 x; 4 y; 8 pieceCount; c fontId; 10 blockZ; 14 text:char *; 18 pieces:List; 38 trinkets:RMultiTrinket *; 3c isInSentence ?; 40 correctWord:char *; 44 textTrinket:RText *; 48 isHeld ?; 4c origin:OMPoint
+@RCharacter d0
+14 deletionListeners:List; 34 fidgetGroups:List; 54 speechQueue:List; 74 idleTask:IdleTask *; 78 partAnimations:RAnimation *[3]; 84 parts:RMultiTrinket *; 88 finishedCallback:Callback * ?; 8c fullBodyAnimation:RAnimation *; 90 speech:CharacterSpeech *; 94 activeFidgetGroup:FidgetGroup *; 98 grabCursor:OMCursor *; 9c openHandCursor:OMCursor *; a0 activity; a4 position:OMPoint; ac settleFrames:int[3]; b8 numberId ?; bc operatorId ?; c0 z; c4 moveSpeedX ?; c8 moveSpeedY ?; cc characterFlags
+@RChemical 108
+d0 formulaText:char *; d4 normalFontId; d8 smallFontId; dc colorIndex; e0 parts:List; 100 normalFont:OMFont *; 104 smallFont:OMFont *
+@RCliffData 94
+90 levelData:void *
+@RDatasetBank 28
+14 datasets:void *; 18 selectedEntry; 1c numDatasets; 20 currentDataset; 24 entries:DatasetEntry *
+@RDatFile 638
+14 variableCount; 18 capacity; 1c freeSlot; 20 firstFreeSlot; 24 file:void *; 28 variables:DatVariable *[300]; 4d8 nameBuffer:char[32]; 4f8 valueBuffer:char[32]; 518 fileName:char[288]
+@REquText 104
+d0 textBuffer:char *; d4 baseText:char *; d8 exponentText:char *; dc font:OMFont *; e0 radicalAnimation:RAnimation *; e4 previousCharacter:char; e8 textWidth ?; ec radicalStart ?; f0 lineStart ?; f4 pointX; f8 pointY; fc lineY; 100 colorIndex
+@REvent 3c
+14 previousCloseCallback:Callback *; 18 previousMouseCallback:Callback *; 1c previousKeyCallback:Callback *; 20 timeOutTask:IdleTask *; 24 timeOut; 28 lastEventTime; 30 cursorPosition:OMPoint; 38 isRunning
+@RFraction 12c
+d0 wholePart; d4 numerator; d8 denominator; dc wholeFontId; e0 fractionFontId; e4 colorIndex; e8 wholeText:char[20]; fc numeratorText:char[20]; 110 denominatorText:char[20]; 124 wholeFont:OMFont *; 128 fractionFont:OMFont *
+@RFractionMath 40
+14 whole1; 18 whole2; 1c wholeResult; 20 numerator1; 24 numerator2; 28 numeratorResult; 2c denominator1; 30 denominator2; 34 denominatorResult; 38 multiplier1 ?; 3c multiplier2 ?
+@RList f4
+d0 trinkets:List; f0 index
+@RMultiTrinket 94
+14 deletionListeners:List; 34 trinkets:List; 54 finishedCallback:Callback *; 58 mouseDownCallback:Callback *; 5c dragCallback:Callback *; 60 mouseUpCallback:Callback *; 64 dblClickCallback:Callback *; 68 placeCallback:Callback *; 6c flyOnCallback:Callback *; 70 flyOffCallback:Callback *; 74 openHandCursor:OMCursor *; 78 grabCursor:OMCursor *; 7c lastMousePosition:OMPoint
+@RNestData 24
+14 levelData:void *; 18 answerData:void *; 1c recordCount; 20 fileKind ?
+@RPButton 1d8
+1b8 isPressPending; 1bc soundId:short; 1c0 soundStream:OMIStream *; 1c4 sound:OMWaveSound *; 1c8 blinkStartTime; 1cc blinkInterval; 1d0 pressedCallback:Callback *; 1d4 upSequence
+@RSelList 2fc
+d0 highlightedBackgroundColor:OMColor; dc listBackgroundColor:OMColor; e8 matchedTextColor:OMColor; f4 normalTextColor:OMColor; 100 selectedTextColor:OMColor; 10c textFont:OMFont *; 110 typingState; 114 entryIsValid; 118 deletedEntry; 11c highlightedEntry; 120 firstVisibleEntry; 124 lineHeight; 128 entryCount; 12c visibleLines; 130 typedText:char[24]; 148 entries:SelListEntry *[99]; 2d4 deletedText:char[24]; 2ec maxPoints; 2f0 rankId; 2f4 disabled; 2f8 showScoreAndRank
+@SelListEntry 24
+0 text:char[24]; 18 matchedLength ?; 1c entryValue ?; 20 isSelected ?
+@RSmackerMovie 178
+d0 idleTask:IdleTask *; d4 signalFrames:List; f4 nextSignal:ListNode *; f8 nextSignalList:List *; fc pausesWorld ?; 100 isPlaying; 104 closesWhenDone ?; 108 usesOwnPalette; 10c frameCanvas:OMMemCanvas *; 110 finishedCallback:Callback *; 114 frameCallback:Callback *; 118 smack:Smack *; 11c summary:SmackSummary; 168 summaryIndex; 16c summaryIndex2 ?; 170 openFlags; 174 fileName:char *
+@RTBitmap dc
+d0 resourceId:short; d4 dib:OMDib *; d8 isCentered ?; e4 childHead:ListNode *; fc childCount
+@RTStaticText d8
+28 world:OMTrinketWorld *; 48 rect:OMRect; d0 font:OMFont *; d4 text:char *
+@RText 10c
+d0 textAlignment ?; d4 centered; d8 isSingleLine; dc wrap; e0 linefeed; e4 text:char *; e8 userData; ec font:OMFont *; f0 textCursor:OMCursor *; f4 pointX; f8 pointY; fc colorIndex; 100 leftBearing; 104 hasTextCursor; 108 ownsFont
+@RTimer 34
+14 idleTask:IdleTask *; 18 interval; 1c lastTime; 20 isRunning; 24 callback:void *; 28 cycleFirstColor; 2c cycleLastColor; 30 cycleStep
+@SavedBackground c
+0 x; 4 y; 8 canvas:OMMemCanvas *
+@ScheduledCall 10
+0 signalName:char *; 4 object ?; 8 methodIndex ?; c argumentText:char *
+@ScriptEngine 790
+8 resetCallback:Callback *; c statementCallback:Callback *; 10 stopCallback:Callback *; 14 errorCallback:Callback *; 18 statements:ScriptStatement *; 1c codeArguments:short *; 20 callStack:short *; 24 fileName:char[512]; 224 openFileIndex; 228 loops:ScriptLoop[128]; 728 statementCount; 72c argumentCount; 730 loopDepth; 734 idleStatement; 738 scheduledStatement; 73c scheduledFrameCount; 740 idleFrameCount; 744 scheduleInterval; 748 idleInterval; 74c isBreaking ?; 750 isLoaded; 754 conditionIsTrue; 758 isSavedState; 75c stopRequested; 760 isFirstRun ?; 764 switchDepth ?; 76c returnCode; 770 currentStatement; 774 blockDepth; 778 callDepth; 77c lastCondition; 780 savedStatement; 784 savedBlockDepth; 788 savedCallDepth; 78c savedCondition
+@SharedPalette c
+0 colors:void *; 4 useCount; 8 resourceId:short
+@SoundBuffer a0
+0 chunks:List; 20 startedSounds:List; 40 loopedSounds:List; 60 stoppedSounds:List; 80 header:WaveHeader
+@TextHolder 4
+0 text:char *
+@OMAnimation
+@RCliffData
+18 matrices:void *[30]
+@EPAMatch
+d4 connection:short; d8 correctConnection:short
+@FidgetEntry 18
+4 animation:RAnimation *; 8 animationId; c fidgetFieldC ?; 10 fidgetField10 ?; 14 fidgetFlags
+@ActivityInfo 44
+0 scriptName:char *; 4 movies:List; 24 levels:ActivityLevel *; 28 id; 2c levelCount; 30 level; 34 points; 38 forwardDirection; 3c pendingLevel; 40 flags
+@ActivityLevel c
+0 attempts ?; 4 correct; 8 buttonState
+@ActivityMovie 8
+0 name:char *; 4 id
+@MapState 34
+0 activity:ActivityInfo *; 4 links:List; 24 id; 28 background; 2c backgroundMusic; 30 flags
+@MapLink 10
+0 target:MapState *; 4 movie:ActivityMovie *; 8 direction; c flags
+@TokenGroup 1c
+4 setCount; 8 tokenCount; c tokens:int *; 10 type; 14 rewardedCount; 18 tileIndex
+@NFNTHeader 1a
+0 fontType:short; 2 firstCharacter:short; 4 lastCharacter:short; 6 maxWidth:short; 8 maxKern:short; a negativeDescent:short; c rectWidth:short; e rectHeight:short; 10 offsetWidthTable:short; 12 ascent:short; 14 descent:short; 16 leading:short; 18 rowWords:short
+@TrinketEntry 8
+0 trinket:OMTrinket *; 4 flags
+@CharacterSpeech 8
+0 wave:OMWaveSound *; 4 stream:OMIStream *
+@DeletionListener 8
+0 listener; 4 callback:MethodCallback *
+@FidgetGroup 34
+0 fidgets:List; 20 nextFidgetTime; 24 minDelay; 28 maxDelay; 2c id; 30 flags
+
+@ScriptStatement 8
+0 opcode; 4 firstArgument:short; 6 unused:short
+@ScriptLoop a
+0 counter:short; 2 direction:short; 4 limit:short; 6 step:short; 8 startStatement:short
+@MixChunk 20
+0 samples:byte *; 4 length; 8 startTime; c playPosition; 10 loopsPlayed; 14 nextStartBuffer; 18 nextBuffer; 1c sound:OMWaveSound *
+
+@FontEntry 18
+0 kind; 4 font:OMFont *; 8 name:char *; c style; 10 size; 14 useCount
+@FontSubstitution 20
+0 sourceKind; 4 source:void *; 8 sourceStyle; c sourceSize; 10 targetKind; 14 target:void *; 18 targetStyle; 1c targetSize
+@DatasetEntry c
+0 count; 4 position; 8 datasetField8 ?
+@CollisionInfo 10
+0 first:OMTrinket *; 4 second:OMTrinket *; 8 callback:Callback *; c distance
+@RVText
+d0 textAnimation:OMAnimation *; d4 font:OMFont *
+@Dll16Module 1c
+0 fileName:char *; 4 nameTable:char *; 8 dosHeader:short *; c neHeader:short *; 10 resourceTable:char *; 14 file; 18 useCount

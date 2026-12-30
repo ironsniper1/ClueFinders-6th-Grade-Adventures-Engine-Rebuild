@@ -1,0 +1,7 @@
+401000 AutoRun::WinMain
+401306 CRT::_cinit
+401408 CRT::_XcptFilter
+401549 CRT::xcptlookup
+401a1c CRT::_ioinit
+402382 CRT::free
+4023ef CRT::_heap_alloc

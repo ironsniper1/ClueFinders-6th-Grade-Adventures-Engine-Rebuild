@@ -1,0 +1,4 @@
+
+10003000 __xc_a
+10003004 __xc_z
+10003c24 _osver; 10003c28 _winver; 10003c2c _winmajor; 10003c30 _winminor

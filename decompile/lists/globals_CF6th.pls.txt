@@ -1,0 +1,39 @@
+1003bd54 findInstallLine; 1003bd5c currentActivityIndex; 1003bd60 currentLevel; 1003dcd4 userList; 1003dcd8 openedUserData ?; 1003dcdc userIsOpen:char; 1003dd30 selectedUserIterator
+1003e0a4 _pnhHeap; 1003c924 __sbh_threshold
+
+1003b000 __xc_a
+1003b210 __xc_z
+1003b314 __xi_a
+1003b62c __xi_z
+1003b730 __xp_a
+1003b938 __xp_z
+1003ba3c __xt_a
+1003bc44 __xt_z
+1003be44 __NLG_Destination_address
+1003be4c __NLG_Destination_framePointer
+1003c12c _lockHeap
+1003c14c _lockExit
+1003c15c _lockMultibyte
+1003c16c _lockThreadData
+1003ddec pfnMessageBoxA:void *
+1003ddf0 pfnGetActiveWindow:void *
+1003ddf4 pfnGetLastActivePopup:void *
+1003def4 timeZone_StandardDate_wYear:short
+1003def6 timeZone_StandardDate_wMonth:short
+1003def8 timeZone_StandardDate_wDayOfWeek:short
+1003defa timeZone_StandardDate_wDay:short
+1003defc timeZone_StandardDate_wHour:short
+1003defe timeZone_StandardDate_wMinute:short
+1003df00 timeZone_StandardDate_wSecond:short
+1003df02 timeZone_StandardDate_wMilliseconds:short
+1003df48 timeZone_DaylightDate_wYear:short
+1003df4a timeZone_DaylightDate_wMonth:short
+1003df4c timeZone_DaylightDate_wDayOfWeek:short
+1003df4e timeZone_DaylightDate_wDay:short
+1003df50 timeZone_DaylightDate_wHour:short
+1003df52 timeZone_DaylightDate_wMinute:short
+1003df54 timeZone_DaylightDate_wSecond:short
+1003df56 timeZone_DaylightDate_wMilliseconds:short
+1003c648 dstStart_year; 1003c64c dstStart_yearDay; 1003c650 dstStart_ms; 1003c658 dstEnd_year; 1003c65c dstEnd_yearDay; 1003c660 dstEnd_ms; 1003dd94 _osver; 1003dd98 _winver; 1003dd9c _winmajor; 1003dda0 _winminor; 1003ddd8 ctrlc_action:void *; 1003dddc ctrlbreak_action:void *; 1003dde0 abort_action:void *; 1003dde4 term_action:void *; 1003dde8 consoleHandlerInstalled; 1003c1e8 _crtDbgFlag; 1003c1ec _lRequestCurr; 1003c1f0 _crtBreakAlloc; 1003de60 _pLastBlock:void *; 1003de64 _lTotalAlloc; 1003de68 _pFirstBlock:void *; 1003de6c _lCurAlloc; 1003de70 _lMaxAlloc; 1003c100 _crtAssertBusy; 1003ddfc pfnwsprintfA:void *; 1003e0a0 _newmode
+
+1003c5fb tzname_standardEnd:char; 1003c63b tzname_daylightEnd:char

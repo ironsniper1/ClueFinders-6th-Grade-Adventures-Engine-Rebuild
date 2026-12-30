@@ -1,0 +1,22 @@
+# Host (PC) builds, in WSL: make -f Makefile.host
+#   mpsrun   the script VM alone, every engine class stubbed (coverage report: run-all-scripts.sh)
+#   hostrun  the whole game over a virtual platform (screenshots as BMP; see src/platform/host/plat_host.c)
+CC = gcc
+CFLAGS = -std=gnu99 -O1 -g -Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -fsanitize=address,undefined
+
+VM_SRC = ../src/script/vm.c ../src/script/mps.c
+GAME_SRC = ../src/game.c ../src/script/natives.c $(VM_SRC) \
+           ../src/engine/trinket.c ../src/engine/anim.c ../src/engine/nfnt.c ../src/engine/mixer.c ../src/engine/movie.c ../src/engine/soundbank.c \
+           ../src/rsc/files.c ../src/rsc/ne.c ../src/rsc/aseq.c ../src/rsc/wave.c ../src/rsc/smk.c ../src/platform/host/plat_host.c
+HEADERS = $(wildcard ../src/script/cf6/*.c ../src/*.h ../src/*/*.h ../src/platform/*.h)
+
+all: mpsrun hostrun
+
+mpsrun: mpsrun.c $(VM_SRC) $(HEADERS)
+	$(CC) $(CFLAGS) -o $@ mpsrun.c $(VM_SRC)
+
+hostrun: hostrun.c overlap.c overlap.h $(GAME_SRC) $(HEADERS)
+	$(CC) $(CFLAGS) -o $@ hostrun.c overlap.c $(GAME_SRC) -lm
+
+clean:
+	rm -f mpsrun hostrun
